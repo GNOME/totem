@@ -4,1545 +4,1813 @@
 # This file is distributed under the same license as the totem package.
 # Copyright (C) 2003 Mətin Əmirov
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: totem.HEAD\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2004-06-13 04:36+0200\n"
-"PO-Revision-Date: 2004-06-17 12:36+0300\n"
-"Last-Translator: Mətin Əmirov <metin@karegen.com>\n"
-"Language-Team: Azerbaijani <translation-team-az@lists.sourceforge.net>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/totem/issues\n"
+"POT-Creation-Date: 2026-02-06 15:38+0000\n"
+"PO-Revision-Date: 2026-12-26 19:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: KBabel 1.3\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/playlist.glade.h:1 src/totem-playlist.c:1405
-msgid "Playlist"
-msgstr "Çalğı Siyahısı"
+#: data/appdata/org.gnome.Totem.appdata.xml.in.in:6 src/totem.c:54 src/totem-grilo.c:1925 src/totem-object.c:3868
+msgid "Videos"
+msgstr "Videolar"
 
-#: data/playlist.glade.h:2
-msgid "Repeat _mode"
-msgstr "Tərkarlama _modu"
+#: data/appdata/org.gnome.Totem.appdata.xml.in.in:7 data/org.gnome.Totem.desktop.in.in:3
+msgid "Play movies"
+msgstr "Filmləri oxut"
 
-#: data/playlist.glade.h:3
-msgid "Shuf_fle mode"
-msgstr "_Təkrarlama modu"
+#: data/appdata/org.gnome.Totem.appdata.xml.in.in:11
+msgid "Videos is the official movie player of the GNOME desktop environment. It features a searchable list of local videos, and DVDs, as well as local network video shares (using UPnP/DLNA) and video highlights from a number of web sites."
+msgstr "Videolar GNOME iş masası mühitinin rəsmi film oxuducusudur. O, yerli videoların və DVD-lərin axtarıla bilən siyahısını, həmçinin yerli şəbəkədəki video paylaşımlarını (UPnP/DLNA ilə) və bir sıra veb saytların seçilmiş videolarını təqdim edir."
 
-#: data/playlist.glade.h:4
-msgid "_Add..."
-msgstr "Əlavə _Et..."
+#: data/appdata/org.gnome.Totem.appdata.xml.in.in:17
+msgid "Videos comes with added functionality such as a subtitle downloader, the ability to speed up or down playback, create screenshot galleries, and support for recording DVDs."
+msgstr "Videolar altyazı endirici, oxutmanı sürətləndirmək və ya yavaşlatmaq, ekran görüntüsü qalereyaları yaratmaq və DVD yazmaq dəstəyi kimi əlavə imkanlarla gəlir."
 
-#: data/playlist.glade.h:5
-msgid "_Copy Location"
-msgstr "Mövqeyi _Köçür"
+#: data/appdata/org.gnome.Totem.appdata.xml.in.in:38
+msgid "The GNOME developers"
+msgstr "GNOME tərtibatçıları"
 
-#: data/playlist.glade.h:6
-msgid "_Save..."
-msgstr "_Qeyd Et..."
+#: data/org.gnome.Totem.desktop.in.in:2
+msgid "@APPLICATION_NAME@"
+msgstr "@APPLICATION_NAME@"
 
-#: data/properties.glade.h:1 data/screenshot.glade.h:1 data/totem.glade.h:1
-msgid "    "
-msgstr "    "
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon! Do NOT translate or remove the application name from the list! It is used for search.
+#: data/org.gnome.Totem.desktop.in.in:5
+msgid "Video;Movie;Film;Clip;Series;Player;DVD;TV;Disc;Totem;"
+msgstr "Video;Film;Klip;Serial;Oxuducu;Movie;Clip;Series;Player;DVD;TV;Disc;Totem;"
 
-#: data/properties.glade.h:2 src/bacon-video-widget-properties.c:146
-msgid "0 frames per second"
-msgstr "saniyədə 0 kadr"
-
-#. Bitrate
-#: data/properties.glade.h:3 src/bacon-video-widget-properties.c:148
-msgid "0 kbps"
-msgstr "0 kbps"
-
-#. 0 seconds
-#: data/properties.glade.h:4 data/totem.glade.h:2
-#: src/bacon-video-widget-properties.c:102
-msgid "0 seconds"
-msgstr "0 saniyə"
-
-#. Dimensions
-#: data/properties.glade.h:5 src/bacon-video-widget-properties.c:141
-msgid "0 x 0"
-msgstr "0 x 0"
-
-#: data/properties.glade.h:6
-msgid "<b>Audio</b>"
-msgstr "<b>Audio</b>"
-
-#: data/properties.glade.h:7
-msgid "<b>General</b>"
-msgstr "<b>Ümumi</b>"
-
-#: data/properties.glade.h:8
-msgid "<b>Video</b>"
-msgstr "<b>Video</b>"
-
-#: data/properties.glade.h:9
-msgid "Artist:"
-msgstr "İfa Edən: "
-
-#: data/properties.glade.h:10
-msgid "Bitrate:"
-msgstr "Vuruş sıxlığı:"
-
-#: data/properties.glade.h:11
-msgid "Codec:"
-msgstr "Kodek:"
-
-#: data/properties.glade.h:12
-msgid "Dimensions:"
-msgstr "Ölçülər:"
-
-#: data/properties.glade.h:13
-msgid "Duration:"
-msgstr "Sürəklik:"
-
-#: data/properties.glade.h:14
-msgid "Framerate:"
-msgstr "Kadr sıxlığı:"
-
-#. Video Codec
-#. Audio Codec
-#: data/properties.glade.h:15 src/bacon-video-widget-properties.c:143
-#: src/bacon-video-widget-properties.c:150
-#: src/bacon-video-widget-properties.c:219
-#: src/bacon-video-widget-properties.c:251
-msgid "N/A"
-msgstr "M/D"
-
-#: data/properties.glade.h:16 src/totem.c:2038
-msgid "Properties"
-msgstr "Xüsusiyyətlər"
-
-#: data/properties.glade.h:17
-msgid "Title:"
-msgstr "Başlıq:"
-
-#. Title
-#. Artist
-#. Year
-#: data/properties.glade.h:18 src/bacon-video-widget-properties.c:133
-#: src/bacon-video-widget-properties.c:135
-#: src/bacon-video-widget-properties.c:137
-#: src/bacon-video-widget-properties.c:168
-#: src/bacon-video-widget-properties.c:175
-#: src/bacon-video-widget-properties.c:182
-msgid "Unknown"
-msgstr "Naməlum"
-
-#: data/properties.glade.h:19
-msgid "Year:"
-msgstr "İl:"
-
-#: data/screenshot.glade.h:2 data/uri.glade.h:1
-msgid "*"
-msgstr "*"
-
-#: data/screenshot.glade.h:3
-msgid "<b>Preview</b>"
-msgstr "<b>Nümayiş</b>"
-
-#: data/screenshot.glade.h:4 src/totem-screenshot.c:268
-msgid "Save Screenshot"
-msgstr "Ekran Görüntüsünü Qeyd Et"
-
-#: data/screenshot.glade.h:5
-msgid "Save screenshot"
-msgstr "Ekran görüntüsünü qeyd et"
-
-#: data/screenshot.glade.h:6
-msgid "Save screenshot to _desktop"
-msgstr "Ekran görüntüsünü _masa üstünə qeyd et"
-
-#: data/screenshot.glade.h:7
-msgid "Save screenshot to _file:"
-msgstr "Ekran görüntüsünü fayla _qeyd et:"
-
-#: data/totem.desktop.in.h:1
-msgid "Play movies and songs"
-msgstr "Film və mahnlıarı seyr edin və dinləyin"
-
-#. Title
-#: data/totem.desktop.in.h:2 data/totem.glade.h:101 src/totem.c:709
-#: src/totem.c:3656
-msgid "Totem Movie Player"
-msgstr "Totem Video Çalğıcısı"
-
-#: data/totem.glade.h:3
-msgid "1.5 Mbps T1/Intranet/LAN"
-msgstr "1.5 Mbps T1/Intranet/LAN"
-
-#: data/totem.glade.h:4
-msgid "112 Kbps Dual ISDN/DSL"
-msgstr "112 Kbps Dual ISDN/DSL"
-
-#: data/totem.glade.h:5
-msgid "14.4 Kbps Modem"
-msgstr "14.4 Kbps Modem"
-
-#: data/totem.glade.h:6
-msgid "16:9 (Widescreen)"
-msgstr "16:9 (Geniş Ekran)"
-
-#: data/totem.glade.h:7
-msgid "19.2 Kbps Modem"
-msgstr "19.2 Kbps Modem"
-
-#: data/totem.glade.h:8
-msgid "2.11:1 (DVB)"
-msgstr "2.11:1 (DVB)"
-
-#: data/totem.glade.h:9
-msgid "256 Kbps DSL/Cable"
-msgstr "256 Kbps DSL/Cable"
-
-#: data/totem.glade.h:10
-msgid "28.8 Kbps Modem"
-msgstr "28.8 Kbps Modem"
-
-#: data/totem.glade.h:11
-msgid "33.6 Kbps Modem"
-msgstr "33.6 Kbps Modem"
-
-#: data/totem.glade.h:12
-msgid "34.4 Kbps Modem"
-msgstr "34.4 Kbps Modem"
-
-#: data/totem.glade.h:13
-msgid "384 Kbps DSL/Cable"
-msgstr "384 Kbps DSL/Cable"
-
-#: data/totem.glade.h:14
-msgid "4-channel"
-msgstr "4-kanal"
-
-#: data/totem.glade.h:15
-msgid "4:3 (TV)"
-msgstr "4:3 (TV)"
-
-#: data/totem.glade.h:16
-msgid "5.0-channel"
-msgstr "5.0-kanal"
-
-#: data/totem.glade.h:17
-msgid "5.1-channel"
-msgstr "5.1-kanal"
-
-#: data/totem.glade.h:18
-msgid "512 Kbps DSL/Cable"
-msgstr "512 Kbps DSL/Cable"
-
-#: data/totem.glade.h:19
-msgid "56 Kbps Modem/ISDN"
-msgstr "56 Kbps Modem/ISDN"
-
-#: data/totem.glade.h:20
-msgid "<b>Audio Output</b>"
-msgstr "<b>Audio Çıxış</b>"
-
-#: data/totem.glade.h:21
-msgid "<b>Color balance</b>"
-msgstr "<b>Rəng tarazlığı</b>"
-
-#: data/totem.glade.h:22
-msgid "<b>Display</b>"
-msgstr "<b>Displey</b>"
-
-#: data/totem.glade.h:23
-msgid "<b>Networking</b>"
-msgstr "<b>Şəbəkə</b>"
-
-#: data/totem.glade.h:24
-msgid "<b>Optical Device</b>"
-msgstr "<b>Optik Avadanlıq</b>"
-
-#: data/totem.glade.h:25
-msgid "<b>Proprietary Plugins</b>"
-msgstr "<b>Əlavələr</b>"
-
-#: data/totem.glade.h:26
-msgid "<b>TV-Out</b>"
-msgstr "<b>TV-Çıxışı</b>"
-
-#: data/totem.glade.h:27
-msgid "<b>Visual Effects</b>"
-msgstr "<b>Əyani Effektlət</b>"
-
-#: data/totem.glade.h:28
-msgid "AC3 Passthrough"
-msgstr "AC3 Passthrough"
-
-#: data/totem.glade.h:29
-msgid "A_udio Menu"
-msgstr "A_udio Menyusu"
-
-#: data/totem.glade.h:30
-msgid "Always on _Top"
-msgstr "Həmişə Ü_stdə"
-
-#: data/totem.glade.h:31
-msgid "Always on top"
-msgstr "Hər zaman üstdə"
-
-#: data/totem.glade.h:32
-msgid "Audio"
-msgstr "Audio"
-
-#: data/totem.glade.h:33 src/totem.c:2898 src/totem.c:2919
-msgid "Auto"
-msgstr "Avtomatik"
-
-#: data/totem.glade.h:34
-msgid "Automatically _resize the window when a new video is loaded"
-msgstr "Yeni video açılanda pəncərəni _avtomatik ölçüləndir"
-
-#: data/totem.glade.h:35
-msgid "Co_ntrast:"
-msgstr "Ko_ntrast:"
-
-#: data/totem.glade.h:36
-msgid "Connection _speed:"
-msgstr "Bağlantı_sürəti:"
-
-#: data/totem.glade.h:37
-msgid "Deinterlace"
-msgstr "Qarışmanı Ləğv Et"
-
-#: data/totem.glade.h:38
-msgid "Display"
-msgstr "Ekran"
-
-#: data/totem.glade.h:39
-msgid "Exit Fullscreen"
-msgstr "Tam Ekran Modundan Çıx"
-
-#: data/totem.glade.h:40
-msgid "Extra Large"
-msgstr "Çox Böyük"
-
-#: data/totem.glade.h:41
-msgid "File name"
-msgstr "Fayl adı"
-
-#: data/totem.glade.h:42
-msgid "General"
-msgstr "Ümumi"
-
-#: data/totem.glade.h:43
-msgid "Go to the DVD menu"
-msgstr "DVD menyusuna get"
-
-#: data/totem.glade.h:44
-msgid "Go to the angle menu"
-msgstr "Bucaq menyusuna get"
-
-#: data/totem.glade.h:45
-msgid "Go to the audio menu"
-msgstr "Audio menyusuna get"
-
-#: data/totem.glade.h:46
-msgid "Go to the chapter menu"
-msgstr "Fəsil menyusuna get"
-
-#: data/totem.glade.h:47
-msgid "Go to the title menu"
-msgstr "Başlıq menyusuna get"
-
-#: data/totem.glade.h:48
-msgid "Help contents"
-msgstr "Yardım məzmunu"
-
-#: data/totem.glade.h:49
-msgid "Intranet/LAN"
-msgstr "Intranet/LAN"
-
-#: data/totem.glade.h:50
-msgid "Languages"
-msgstr "Dillər"
-
-#: data/totem.glade.h:51
-msgid "Large"
-msgstr "Geniş"
-
-#: data/totem.glade.h:52 src/totem.c:81
-msgid "Next"
-msgstr "Sonrakı"
-
-#: data/totem.glade.h:53
-msgid "Next chapter or movie"
-msgstr "Sonrakı fəsil ya da film"
-
-#: data/totem.glade.h:54
-msgid "No Language Selection Available"
-msgstr "Heç Bir Dil Seçimi Mövcud Seyil"
-
-#: data/totem.glade.h:55
-msgid "No subtitles selection available"
-msgstr "Alt yazı seçimi mövcud deyil"
-
-#: data/totem.glade.h:56
-msgid "Normal"
-msgstr "Normal"
-
-#: data/totem.glade.h:57
-msgid "Open _Location..."
-msgstr "_Yeri Aç..."
-
-#: data/totem.glade.h:58
-msgid "Open a non-local file"
-msgstr "Yerli olmayan fayl aç"
-
-#: data/totem.glade.h:59
-msgid "Play / Pa_use"
-msgstr "Çal / _Fasilə ver"
-
-#: data/totem.glade.h:60
-msgid "Play _Audio CD"
-msgstr "_Audio CD-ni çal"
-
-#: data/totem.glade.h:61
-msgid "Play _DVD"
-msgstr " _DVD-ni oynat"
-
-#: data/totem.glade.h:62
-msgid "Play _VCD"
-msgstr "_VCD-ni oynat"
-
-#: data/totem.glade.h:63
-msgid "Play a Video CD"
-msgstr "Video CD-ni oynat"
-
-#: data/totem.glade.h:64
-msgid "Play a Video DVD"
-msgstr "Video DVD-ni oynat"
-
-#: data/totem.glade.h:65
-msgid "Play an audio CD"
-msgstr "Audio CD-ni çal"
-
-#: data/totem.glade.h:66
-msgid "Play or pause the movie"
-msgstr "Filmə fasilə ver ya da oynat"
-
-#: data/totem.glade.h:67 src/totem.c:80
-msgid "Play/Pause"
-msgstr "Çal / Fasilə ver"
-
-#: data/totem.glade.h:68 src/totem.c:82
-msgid "Previous"
-msgstr "Əvvəlki"
-
-#: data/totem.glade.h:69
-msgid "Previous chapter or movie"
-msgstr "Öncəki fəsil ya da film"
-
-#: data/totem.glade.h:70
-msgid "S_ubtitles"
-msgstr "Alt _Yazılar"
-
-#: data/totem.glade.h:71
-msgid "Sat_uration:"
-msgstr "_Doyğunluq"
-
-#: data/totem.glade.h:72
-msgid "Set the aspect ratio"
-msgstr "Görünüş nisbətini seç"
-
-#: data/totem.glade.h:73
-msgid "Set the repeat mode"
-msgstr "Təkrarlama modunu aç"
-
-#: data/totem.glade.h:74
-msgid "Set the shuffle mode"
-msgstr "Qarışdırma modunu seç"
-
-#: data/totem.glade.h:75
-msgid "Sets 16:9 (Anamorphic) aspect ratio"
-msgstr "16:9 (Anamorfik) görünüş nisbətini seçər"
-
-#: data/totem.glade.h:76
-msgid "Sets 2.11:1 (DVB) aspect ratio"
-msgstr "2.11:1 (DVB) görünüş nisbətini seçər"
-
-#: data/totem.glade.h:77
-msgid "Sets 4:3 (TV) aspect ratio"
-msgstr "4:3 (TV) görünüş nisbətini seçər"
-
-#: data/totem.glade.h:78
-msgid "Sets automatic aspect ratio"
-msgstr "Avtomatik görünüş nisbətini seçər"
-
-#: data/totem.glade.h:79
-msgid "Sets square aspect ratio"
-msgstr "Dörtbucaq görünüş nisbətini seçər"
-
-#: data/totem.glade.h:80
-msgid "Show _Controls"
-msgstr "İdarələri _Göstər"
-
-#: data/totem.glade.h:81
-msgid "Show _visual effects when an audio file is played"
-msgstr "Audio fayl çalınanda _əyani effektlər göstər"
-
-#: data/totem.glade.h:82
-msgid "Show controls"
-msgstr "İdarələri göstər"
-
-#: data/totem.glade.h:83
-msgid "Show or hide the playlist"
-msgstr "Çalğı siyahısını göstər ya da gizlət"
-
-#: data/totem.glade.h:84
-msgid "Show/Hide Playlist"
-msgstr "Çalğı Siyahısını Göstər/Gizlət"
-
-#: data/totem.glade.h:85
-msgid "Shuff_le Mode"
-msgstr "_Qarışdırma Modu"
-
-#: data/totem.glade.h:86
-msgid "Skip _Backwards"
-msgstr "_Geri Sar"
-
-#: data/totem.glade.h:87
-msgid "Skip _Forward"
-msgstr "_İrəli Sar"
-
-#: data/totem.glade.h:88
-msgid "Skip backwards"
-msgstr "Geri sar"
-
-#: data/totem.glade.h:89
-msgid "Skip forward"
-msgstr "İrəli sar"
-
-#: data/totem.glade.h:90
-msgid "Skip to"
-msgstr "Buraya sar"
-
-#: data/totem.glade.h:91
-msgid "Skip to a specific time"
-msgstr "Xüsusi zamana sar"
-
-#: data/totem.glade.h:92
-msgid "Small"
-msgstr "Kiçik"
-
-#: data/totem.glade.h:93
-msgid "Square"
-msgstr "Dörtbucaq"
-
-#: data/totem.glade.h:94
-msgid "Stereo"
-msgstr "Stereo"
-
-#: data/totem.glade.h:95
-msgid "Subtitles"
-msgstr "Alt Yazılar"
-
-#: data/totem.glade.h:96
-msgid "Switch to double size"
-msgstr "İki qat böyüklüyə keç"
-
-#: data/totem.glade.h:97
-msgid "Switch to fullscreen"
-msgstr "Tam ekran moduna keç"
-
-#: data/totem.glade.h:98
-msgid "Take _Screenshot"
-msgstr "Ekran _Görüntüsünü Al"
-
-#: data/totem.glade.h:99
-msgid "Take a screenshot"
-msgstr "Ekran görüntüsünü al"
-
-#: data/totem.glade.h:100
-msgid "Time:"
-msgstr "Vaxt:"
-
-#: data/totem.glade.h:102
-msgid "Totem Preferences"
-msgstr "Totem Qurğuları"
-
-#: data/totem.glade.h:103
-msgid "Tv-out in fullscreen by Nvidia (NTSC)"
-msgstr "Tam ekran modunda Tv-çıxış, Nvidia (NTSC)"
-
-#: data/totem.glade.h:104
-msgid "Tv-out in fullscreen by Nvidia (PAL)"
-msgstr "Tam ekran modunda Tv-çıxış, Nvidia (PAL)"
-
-#: data/totem.glade.h:105
-msgid "Visualization _size:"
-msgstr "Əyani effekt _böyüklüyü:"
-
-#: data/totem.glade.h:106
-msgid "Volume _Down"
-msgstr "Səsi A_zalt"
-
-#: data/totem.glade.h:107
-msgid "Volume _Up"
-msgstr "Səsi _Artır"
-
-#: data/totem.glade.h:108
-msgid "Volume down"
-msgstr "Səsi azalt"
-
-#: data/totem.glade.h:109
-msgid "Volume up"
-msgstr "Səsi artır"
-
-#: data/totem.glade.h:110 data/vanity.glade.h:7
-msgid "Zoom _1:1"
-msgstr "Yaxınlıq _1:1"
-
-#: data/totem.glade.h:111 data/vanity.glade.h:8
-msgid "Zoom _2:1"
-msgstr "Yaxınlıq _2:1"
-
-#: data/totem.glade.h:112
-msgid "Zoom to half size"
-msgstr "Yarı böyüklüyə ölçüləndir"
-
-#: data/totem.glade.h:113
-msgid "Zoom to one for one size"
-msgstr "Tam böyüklüyə ölçüləndir"
-
-#: data/totem.glade.h:114
-msgid "_Add Proprietary Plugins..."
-msgstr "Əlavələr Əlavə _Et..."
-
-#: data/totem.glade.h:115
-msgid "_Angle Menu"
-msgstr "_Bucaq Menyusu"
-
-#: data/totem.glade.h:116
-msgid "_Aspect Ratio"
-msgstr "Görünüş _Nisbəti"
-
-#: data/totem.glade.h:117
-msgid "_Audio output type:"
-msgstr "_Audio çıxış növü:"
-
-#: data/totem.glade.h:118
-msgid "_Brightness:"
-msgstr "_Parlaqlıq:"
-
-#: data/totem.glade.h:119
-msgid "_Chapter Menu"
-msgstr "_Fəsil Menyusu"
-
-#: data/totem.glade.h:120
-msgid "_Contents"
-msgstr "_Məzmun"
-
-#: data/totem.glade.h:121
-msgid "_DVD Menu"
-msgstr "_DVD Menyusu"
-
-#: data/totem.glade.h:122
-msgid "_DXR3 TV-out"
-msgstr "_DXR3 TV-çıxışı"
-
-#: data/totem.glade.h:123
-msgid "_Deinterlace"
-msgstr "_Qarışmanı Ləğv Et"
-
-#: data/totem.glade.h:124
-msgid "_Eject"
-msgstr "Çı_xart"
-
-#: data/totem.glade.h:125
-msgid "_Fullscreen"
-msgstr "_Tam Ekran"
-
-#: data/totem.glade.h:126
-msgid "_Go"
-msgstr "_Get"
-
-#: data/totem.glade.h:127
-msgid "_Hue:"
-msgstr "Çö_hrə"
-
-#: data/totem.glade.h:128
-msgid "_Languages"
-msgstr "_Dillər"
-
-#: data/totem.glade.h:129
-msgid "_Movie"
-msgstr "_Film"
-
-#: data/totem.glade.h:130
-msgid "_Next Chapter/Movie"
-msgstr "_Sonrakı Fəsil/Film"
-
-#: data/totem.glade.h:131
-msgid "_No TV-out"
-msgstr "TV-çıxışı Yoxdur"
-
-#: data/totem.glade.h:132
-msgid "_Optical device path:"
-msgstr "_Optik avadanlığın yolu:"
-
-#: data/totem.glade.h:133
-msgid "_Previous Chapter/Movie"
-msgstr "Ə_vvəlki Fəsil/Film"
-
-#: data/totem.glade.h:134
-msgid "_Repeat Mode"
-msgstr "Tərkarlama _Modu"
-
-#: data/totem.glade.h:135
-msgid "_Reset defaults"
-msgstr "Ön qurğuları _sıfırla"
-
-#: data/totem.glade.h:136
-msgid "_Show/Hide Playlist"
-msgstr "Çalğı Siyahısını _Göstər/Gizlət"
-
-#: data/totem.glade.h:137
-msgid "_Skip to..."
-msgstr "Buraya _sar..."
-
-#: data/totem.glade.h:138
-msgid "_Skip to:"
-msgstr "Buraya _sar:"
-
-#: data/totem.glade.h:139
-msgid "_Sound"
-msgstr "_Səs"
-
-#: data/totem.glade.h:140
-msgid "_Title Menu"
-msgstr "_Başlıq Menyusu"
-
-#: data/totem.glade.h:141
-msgid "_Type of visualization:"
-msgstr "Əyani bəzək _növü:"
-
-#: data/totem.glade.h:142 data/vanity.glade.h:10
-msgid "_Zoom 1:2"
-msgstr "_Yaxınlıq 1:2"
-
-#: data/totem.glade.h:143
-msgid "seconds"
-msgstr "saniyə"
-
-#: data/totem.schemas.in.h:1
-msgid "Enable deinterlacing"
-msgstr "Qarışmanı ləğv etmə fəal"
-
-#: data/totem.schemas.in.h:2
-msgid "Enable deinterlacing."
-msgstr "Qarışmanı ləğv etməni fəallaşdır."
-
-#: data/totem.schemas.in.h:3
-msgid "Height of the video widget"
-msgstr "Video pəncərəsinin hündürlüyü"
-
-#: data/totem.schemas.in.h:4
-msgid "Name of the visual effects plugins"
-msgstr "Əyani effekt əlavələrinin adı"
-
-#: data/totem.schemas.in.h:5
-msgid "Name of the visual effects plugins."
-msgstr "Əyani effekt əlavələrinin adı."
-
-#: data/totem.schemas.in.h:6
-msgid "Path to the optical media device"
-msgstr "Optik medya avadanlığına yol"
-
-#: data/totem.schemas.in.h:7
-msgid "Path to the optical media device."
-msgstr "Optik medya avadanlığının cığırı."
-
-#: data/totem.schemas.in.h:8
-msgid "Repeat mode"
-msgstr "Tərkarlama modu"
-
-#: data/totem.schemas.in.h:9
-msgid "Repeat mode."
-msgstr "Tərkarlama modu."
-
-#: data/totem.schemas.in.h:10
-msgid "Resize the canvas automatically on file load"
-msgstr "Fayl açılanda kanvası avtomatik ölçüləndir"
-
-#: data/totem.schemas.in.h:11
-msgid "Resize the canvas automatically on file load."
-msgstr "Fayl açılanda kanvası avtomatik ölçüləndir."
-
-#: data/totem.schemas.in.h:12
-msgid "Show visual effects when no video is displayed"
-msgstr "Əyani effektləri video göstərilməyəndə işlət"
-
-#: data/totem.schemas.in.h:13
-msgid "Show visual effects when playing an audio only file."
-msgstr "Əyani effektləri yalnız audio fayl çalınanda işlət."
-
-#: data/totem.schemas.in.h:14
-msgid "Shuffle mode"
-msgstr "Qarışdırma modu"
-
-#: data/totem.schemas.in.h:15
-msgid "Shuffle mode."
-msgstr "Qarışdırma modu."
-
-#: data/totem.schemas.in.h:16
+#: data/org.gnome.totem.gschema.xml.in:6
 msgid "The brightness of the video"
 msgstr "Videonun parlaqlığı"
 
-#: data/totem.schemas.in.h:17
-msgid "The brightness of the video."
-msgstr "Videonun parlaqlığı."
-
-#: data/totem.schemas.in.h:18
+#: data/org.gnome.totem.gschema.xml.in:10
 msgid "The contrast of the video"
 msgstr "Videonun kontrastı"
 
-#: data/totem.schemas.in.h:19
-msgid "The contrast of the video."
-msgstr "Videonun kontrastı."
-
-#: data/totem.schemas.in.h:20
+#: data/org.gnome.totem.gschema.xml.in:14
 msgid "The hue of the video"
-msgstr "Videonun çöhrəsi"
+msgstr "Videonun çaları"
 
-#: data/totem.schemas.in.h:21
-msgid "The hue of the video."
-msgstr "Videonun çöhrəsi."
-
-#: data/totem.schemas.in.h:22
+#: data/org.gnome.totem.gschema.xml.in:18
 msgid "The saturation of the video"
 msgstr "Videonun doyğunluğu"
 
-#: data/totem.schemas.in.h:23
-msgid "The saturation of the video."
-msgstr "Videonun doyğunluğu."
+#: data/org.gnome.totem.gschema.xml.in:22
+msgid "Repeat mode"
+msgstr "Təkrarlama rejimi"
 
-#: data/totem.schemas.in.h:24
+#: data/org.gnome.totem.gschema.xml.in:26
+msgid "Whether to disable deinterlacing for interlaced movies"
+msgstr "Sətiraşırı filmlər üçün deinterleysin deaktiv edilib-edilməyəcəyi"
+
+#: data/org.gnome.totem.gschema.xml.in:30
 msgid "Type of audio output to use"
-msgstr "İstifadə ediləcək audio çıxış növü"
+msgstr "İstifadə olunacaq səs çıxışının növü"
 
-#: data/totem.schemas.in.h:25
-msgid ""
-"Type of audio output to use: \"0\" for stereo, \"1\" for 4-channel output, "
-"\"2\" for 5.0 channel output, \"3\" for 5.1 channel output, \"4\" for AC3 "
-"Passthrough."
-msgstr ""
-"İstifadə ediləcək audio çıxış növü: \"0\" stereo üçün , \"1\" 4-kanallı "
-"çıxış üçün, \"2\" 5.0 kanallı çıxış üçün, \"3\" 5.1 kanallı çıxış üçün, \"4"
-"\"  AC3 Passthrough üçün."
+#: data/org.gnome.totem.gschema.xml.in:34
+msgid "Network buffering threshold"
+msgstr "Şəbəkə buferləmə həddi"
 
-#: data/totem.schemas.in.h:26
-msgid "Whether the main window should stay on top"
-msgstr "Əsas pəncərənin həmişə üstdə olması"
+#: data/org.gnome.totem.gschema.xml.in:35
+msgid "Amount of data to buffer for network streams before starting to display the stream (in seconds)."
+msgstr "Şəbəkə axınını göstərməyə başlamazdan əvvəl buferə yığılacaq verilənlərin miqdarı (saniyə ilə)."
 
-#: data/totem.schemas.in.h:27
-msgid "Whether the main window should stay on top of the other ones"
-msgstr "Əsas pəncərənin həmişə başqa pəncərələrin üstündə olması"
+#: data/org.gnome.totem.gschema.xml.in:39
+msgid "Subtitle font"
+msgstr "Altyazı şrifti"
 
-#: data/totem.schemas.in.h:28
-msgid "Whether to enable debug for the playback engine"
-msgstr "Oxuma motoru üçün xəta ayırmanın fəal edilməsi"
+#: data/org.gnome.totem.gschema.xml.in:40
+msgid "Pango font description for subtitle rendering."
+msgstr "Altyazıların göstərilməsi üçün Pango şrift təsviri."
 
-#: data/totem.schemas.in.h:29
-msgid "Whether to enable debug for the playback engine."
-msgstr "Oxuma mühərriki üçün xəta ayırmanın fəal edilməsi"
+#: data/org.gnome.totem.gschema.xml.in:43
+msgctxt "subtitle-encoding"
+msgid "'UTF-8'"
+msgstr "'UTF-8'"
 
-#: data/totem.schemas.in.h:30
-msgid "Width of the video widget"
-msgstr "Video pəncərəsinin eni"
+#: data/org.gnome.totem.gschema.xml.in:50
+msgid "Subtitle encoding"
+msgstr "Altyazı kodlaşdırması"
 
-#: data/totem.schemas.in.h:31
-msgid "X coordinate for the Playlist"
-msgstr "Çalğı siyahısı üçün X koordinatı"
+#: data/org.gnome.totem.gschema.xml.in:51
+msgid "Encoding character set for subtitle."
+msgstr "Altyazının simvol kodlaşdırması."
 
-#: data/totem.schemas.in.h:32
-msgid "X coordinate for the Playlist."
-msgstr "Çalğı siyahısı üçün X mövqeyi."
+#: data/org.gnome.totem.gschema.xml.in:55
+msgid "Default location for the “Open…” dialogs"
+msgstr "“Aç…” pəncərələrinin standart yeri"
 
-#: data/totem.schemas.in.h:33
-msgid "Y coordinate for the Playlist"
-msgstr "Çalğı siyahısı üçün Y koordinatı"
+#: data/org.gnome.totem.gschema.xml.in:56
+msgid "Default location for the “Open…” dialogs. Default is the current directory."
+msgstr "“Aç…” pəncərələrinin standart yeri. Standart olaraq cari kataloqdur."
 
-#: data/totem.schemas.in.h:34
-msgid "Y coordinate for the Playlist."
-msgstr "Çalğı siyahısı üçün Y mövqeyi."
+#: data/org.gnome.totem.gschema.xml.in:60
+msgid "Default location for the “Take Screenshot” dialogs"
+msgstr "“Ekran görüntüsü çək” pəncərələrinin standart yeri"
 
-#: data/uri.glade.h:2
-msgid "Enter the _location (URI) of the file you would like to open:"
-msgstr "Açmaq istədiyiniz faylın ü_nvanını (URI) girin:"
+#: data/org.gnome.totem.gschema.xml.in:61
+msgid "Default location for the “Take Screenshot” dialogs. Default is the Screenshots directory."
+msgstr "“Ekran görüntüsü çək” pəncərələrinin standart yeri. Standart olaraq ekran görüntüləri kataloqudur."
 
-#: data/uri.glade.h:3
-msgid "Open from URI"
-msgstr "URI-dən aç"
+#: data/org.gnome.totem.gschema.xml.in:65
+msgid "Whether to disable the plugins in the user’s home directory"
+msgstr "İstifadəçinin ev kataloqundakı plaginlərin deaktiv edilib-edilməyəcəyi"
 
-#: data/vanity.desktop.in.h:1
-msgid "Vanity Webcam utility"
-msgstr "Vanity Webcam vasitəsi"
+#: data/org.gnome.totem.gschema.xml.in:69
+msgid "Whether to disable the keyboard shortcuts"
+msgstr "Klaviatura qısayollarının deaktiv edilib-edilməyəcəyi"
 
-#: data/vanity.desktop.in.h:2
-msgid "View live webcam and upload pictures"
-msgstr "Canlı veb kameralarını izləyin və rəsmlərinizi göndərin"
+#: data/org.gnome.totem.gschema.xml.in:73
+msgid "Whether to autoload text subtitle files when a movie is loaded"
+msgstr "Film yüklənəndə mətn altyazı fayllarının avtomatik yüklənib-yüklənməyəcəyi"
 
-#: data/vanity.glade.h:1
-msgid "Save File"
-msgstr "Faylı Qeyd Et"
+#: data/org.gnome.totem.gschema.xml.in:77
+msgid "Active plugins list"
+msgstr "Aktiv plaginlərin siyahısı"
 
-#: data/vanity.glade.h:2 src/vanity.c:262
-msgid "Vanity"
-msgstr "Fanilik"
+#: data/org.gnome.totem.gschema.xml.in:78
+msgid "A list of the names of the plugins which are currently active (loaded and running)."
+msgstr "Hazırda aktiv (yüklənmiş və işləyən) plaginlərin adlarının siyahısı."
 
-#: data/vanity.glade.h:3
-msgid "Vanity Preferences"
-msgstr "Fanilik Qurğuları"
+#: data/org.gnome.totem.gschema.xml.in:82
+msgid "Directories to show"
+msgstr "Göstəriləcək kataloqlar"
 
-#: data/vanity.glade.h:4
-msgid "Zoom 1:1"
-msgstr "Yaxınlıq 1:1"
+#: data/org.gnome.totem.gschema.xml.in:83
+msgid "Directories to show in the browse interface, none by default"
+msgstr "Bələdçi interfeysində göstəriləcək kataloqlar, standart olaraq heç biri"
 
-#: data/vanity.glade.h:5
-msgid "Zoom 1:2"
-msgstr "Yaxınlıq 1:2"
+#: data/org.gnome.totem.gschema.xml.in:87
+msgid "Disable hardware decoders"
+msgstr "Aparat dekoderlərini deaktivləşdir"
 
-#: data/vanity.glade.h:6
-msgid "Zoom 2:1"
-msgstr "Yaxınlıq 2:1"
+#: data/org.gnome.totem.gschema.xml.in:88
+msgid "Disable hardware decoders and use only software decoders. For debugging purposes only."
+msgstr "Aparat dekoderlərini deaktivləşdir və yalnız proqram dekoderlərindən istifadə et. Yalnız sazlama üçündür."
 
-#: data/vanity.glade.h:9
-msgid "_Picture"
-msgstr "_Rəsm"
+#: data/totem-preferences-dialog.ui:13 src/backend/bacon-video-widget.c:5048
+msgid "Stereo"
+msgstr "Stereo"
 
-#: src/bacon-cd-selection.c:257
-msgid "Unnamed CDROM"
-msgstr "Adsız CDROM"
+#: data/totem-preferences-dialog.ui:16
+msgid "4-channel"
+msgstr "4 kanallı"
 
-#: src/bacon-cd-selection.c:302 src/bacon-v4l-selection.c:257
-msgid "Select the drive"
-msgstr "Sürücünü seçin"
+#: data/totem-preferences-dialog.ui:19
+msgid "4.1-channel"
+msgstr "4.1 kanallı"
 
-#: src/bacon-v4l-selection.c:212
-msgid "Unnamed Video Device"
-msgstr "Adsız Video Avadanlıq"
+#: data/totem-preferences-dialog.ui:22
+msgid "5.0-channel"
+msgstr "5.0 kanallı"
 
-#: src/bacon-video-widget-gst.c:62
-msgid "Totem Video Window"
-msgstr "Totem Video Pəncərəsi"
+#: data/totem-preferences-dialog.ui:25
+msgid "5.1-channel"
+msgstr "5.1 kanallı"
 
-#: src/bacon-video-widget-properties.c:82
+#: data/totem-preferences-dialog.ui:28
+msgid "AC3 Passthrough"
+msgstr "AC3 Passthrough"
+
+#: data/totem-preferences-dialog.ui:70
+msgid "Preferences"
+msgstr "Seçimlər"
+
+#: data/totem-preferences-dialog.ui:122
+msgid "External Subtitles"
+msgstr "Xarici altyazılar"
+
+#: data/totem-preferences-dialog.ui:156
+msgid "_Load subtitle files when movie is loaded"
+msgstr "Film yüklənəndə altyazı fayllarını _yüklə"
+
+#: data/totem-preferences-dialog.ui:175
+msgid "_Font:"
+msgstr "_Şrift:"
+
+#: data/totem-preferences-dialog.ui:200
+msgid "_Encoding:"
+msgstr "_Kodlaşdırma:"
+
+#: data/totem-preferences-dialog.ui:239
+msgid "Select Subtitle Font"
+msgstr "Altyazı şriftini seçin"
+
+#: data/totem-preferences-dialog.ui:281
+msgid "Plugins"
+msgstr "Plaginlər"
+
+#: data/totem-preferences-dialog.ui:295
+msgid "Plugins…"
+msgstr "Plaginlər…"
+
+#: data/totem-preferences-dialog.ui:324 src/plugins/properties/properties.ui:23
+msgid "General"
+msgstr "Ümumi"
+
+#. Tab label in the Preferences dialogue
+#: data/totem-preferences-dialog.ui:358 src/plugins/properties/properties.ui:321
+msgid "Video"
+msgstr "Video"
+
+#: data/totem-preferences-dialog.ui:383
+msgid "Disable _deinterlacing of interlaced videos"
+msgstr "Sətiraşırı videoların _deinterleysini deaktivləşdir"
+
+#: data/totem-preferences-dialog.ui:423
+msgid "Color Balance"
+msgstr "Rəng tarazlığı"
+
+#: data/totem-preferences-dialog.ui:463
+msgid "_Brightness:"
+msgstr "_Parlaqlıq:"
+
+#: data/totem-preferences-dialog.ui:489
+msgid "Co_ntrast:"
+msgstr "Ko_ntrast:"
+
+#: data/totem-preferences-dialog.ui:553
+msgid "Sat_uration:"
+msgstr "_Doyğunluq:"
+
+#: data/totem-preferences-dialog.ui:579
+msgid "_Hue:"
+msgstr "Çö_hrə"
+
+#: data/totem-preferences-dialog.ui:646
+msgid "Reset to _Defaults"
+msgstr "_Standart qiymətlərə qaytar"
+
+#: data/totem-preferences-dialog.ui:683
+msgid "Display"
+msgstr "Göstərilmə"
+
+#: data/totem-preferences-dialog.ui:724
+msgid "Audio Output"
+msgstr "Səs çıxışı"
+
+#: data/totem-preferences-dialog.ui:757
+msgid "_Audio output type:"
+msgstr "_Səs çıxışının növü:"
+
+#: data/totem-preferences-dialog.ui:829 src/plugins/properties/properties.ui:512
+msgid "Audio"
+msgstr "Səs"
+
+#: data/shortcuts.ui:16
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: data/shortcuts.ui:21
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Köməyi göstər"
+
+#: data/shortcuts.ui:28
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: data/shortcuts.ui:35
+msgctxt "shortcut window"
+msgid "Add local video"
+msgstr "Yerli video əlavə et"
+
+#: data/shortcuts.ui:42
+msgctxt "shortcut window"
+msgid "Add web video"
+msgstr "Veb video əlavə et"
+
+#: data/shortcuts.ui:49
+msgctxt "shortcut window"
+msgid "Properties"
+msgstr "Xüsusiyyətlər"
+
+#: data/shortcuts.ui:56
+msgctxt "shortcut window"
+msgid "Make Available Offline"
+msgstr "Oflayn əlçatan et"
+
+#: data/shortcuts.ui:63
+msgctxt "shortcut window"
+msgid "Take Screenshot"
+msgstr "Ekran görüntüsü çək"
+
+#: data/shortcuts.ui:70
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
+
+#: data/shortcuts.ui:78
+msgctxt "shortcut window"
+msgid "Volume"
+msgstr "Səs səviyyəsi"
+
+#: data/shortcuts.ui:83
+msgctxt "shortcut window"
+msgid "Increase volume"
+msgstr "Səsi artır"
+
+#: data/shortcuts.ui:90
+msgctxt "shortcut window"
+msgid "Decrease volume"
+msgstr "Səsi azalt"
+
+#: data/shortcuts.ui:97
+msgctxt "shortcut window"
+msgid "Mute/unmute"
+msgstr "Səsi söndür/aç"
+
+#: data/shortcuts.ui:105
+msgctxt "shortcut window"
+msgid "View"
+msgstr "Görünüş"
+
+#: data/shortcuts.ui:110
+msgctxt "shortcut window"
+msgid "Toggle fullscreen"
+msgstr "Tam ekranı aç/bağla"
+
+#: data/shortcuts.ui:117
+msgctxt "shortcut window"
+msgid "Exit fullscreen"
+msgstr "Tam ekrandan çıx"
+
+#: data/shortcuts.ui:124
+msgctxt "shortcut window"
+msgid "Rotate ↷"
+msgstr "Döndər ↷"
+
+#: data/shortcuts.ui:131
+msgctxt "shortcut window"
+msgid "Rotate ↶"
+msgstr "Döndər ↶"
+
+#: data/shortcuts.ui:140
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "Oxutma"
+
+#: data/shortcuts.ui:145
+msgctxt "shortcut window"
+msgid "Play/Pause"
+msgstr "Başlat/Fasilə ver"
+
+#: data/shortcuts.ui:153 data/shortcuts.ui:169
+msgctxt "shortcut window"
+msgid "Previous video or chapter"
+msgstr "Əvvəlki video və ya bölüm"
+
+#: data/shortcuts.ui:161 data/shortcuts.ui:177
+msgctxt "shortcut window"
+msgid "Next video or chapter"
+msgstr "Növbəti video və ya bölüm"
+
+#: data/shortcuts.ui:185
+msgctxt "shortcut window"
+msgid "Skip"
+msgstr "Ötür"
+
+#: data/shortcuts.ui:191 data/shortcuts.ui:253
+msgctxt "shortcut window"
+msgid "Go back 15 seconds"
+msgstr "15 saniyə geri get"
+
+#: data/shortcuts.ui:199 data/shortcuts.ui:261
+msgctxt "shortcut window"
+msgid "Go forward 60 seconds"
+msgstr "60 saniyə irəli get"
+
+#: data/shortcuts.ui:206
+msgctxt "shortcut window"
+msgid "Step back one frame"
+msgstr "Bir kadr geri get"
+
+#: data/shortcuts.ui:213
+msgctxt "shortcut window"
+msgid "Step forward one frame"
+msgstr "Bir kadr irəli get"
+
+#: data/shortcuts.ui:221 data/shortcuts.ui:269
+msgctxt "shortcut window"
+msgid "Go back 5 seconds"
+msgstr "5 saniyə geri get"
+
+#: data/shortcuts.ui:229 data/shortcuts.ui:277
+msgctxt "shortcut window"
+msgid "Go forward 15 seconds"
+msgstr "15 saniyə irəli get"
+
+#: data/shortcuts.ui:237 data/shortcuts.ui:285
+msgctxt "shortcut window"
+msgid "Go back 3 minutes"
+msgstr "3 dəqiqə geri get"
+
+#: data/shortcuts.ui:245 data/shortcuts.ui:293
+msgctxt "shortcut window"
+msgid "Go forward 10 minutes"
+msgstr "10 dəqiqə irəli get"
+
+#: data/shortcuts.ui:300
+msgctxt "shortcut window"
+msgid "Skip to…"
+msgstr "Buraya keç…"
+
+#: data/shortcuts.ui:308
+msgctxt "shortcut window"
+msgid "DVD menu navigation"
+msgstr "DVD menyusunda hərəkət"
+
+#: data/shortcuts.ui:313
+msgctxt "shortcut window"
+msgid "Navigate up"
+msgstr "Yuxarı get"
+
+#: data/shortcuts.ui:320
+msgctxt "shortcut window"
+msgid "Navigate down"
+msgstr "Aşağı get"
+
+#: data/shortcuts.ui:327
+msgctxt "shortcut window"
+msgid "Navigate left"
+msgstr "Sola get"
+
+#: data/shortcuts.ui:334
+msgctxt "shortcut window"
+msgid "Navigate right"
+msgstr "Sağa get"
+
+#: data/shortcuts.ui:342
+msgctxt "shortcut window"
+msgid "Subtitles"
+msgstr "Altyazılar"
+
+#: data/shortcuts.ui:347
+msgctxt "shortcut window"
+msgid "Select next subtitle"
+msgstr "Növbəti altyazını seç"
+
+#: data/shortcuts.ui:354
+msgctxt "shortcut window"
+msgid "Toggle subtitles"
+msgstr "Altyazıları aç/bağla"
+
+#: data/totem.ui:11 data/totem.ui:90
+msgid "Prefere_nces"
+msgstr "_Seçimlər"
+
+#: data/totem.ui:15 data/totem.ui:94
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura qısayolları"
+
+#: data/totem.ui:19
+msgid "_Help"
+msgstr "_Kömək"
+
+#: data/totem.ui:29
+msgid "Add _Local Video…"
+msgstr "_Yerli video əlavə et…"
+
+#: data/totem.ui:34
+msgid "Add _Web Video…"
+msgstr "_Veb video əlavə et…"
+
+#: data/totem.ui:51
+msgid "_Aspect Ratio"
+msgstr "_Tərəflər nisbəti"
+
+#. Translators: an entry in the 'Aspect Ratio' menu, used to choose the displayed aspect ratio of a video
+#: data/totem.ui:54
+msgctxt "Aspect ratio"
+msgid "Auto"
+msgstr "Avtomatik"
+
+#. Translators: an entry in the 'Aspect Ratio' menu, used to choose the displayed aspect ratio of a video
+#: data/totem.ui:59
+msgctxt "Aspect ratio"
+msgid "Square"
+msgstr "Kvadrat"
+
+#. Translators: an entry in the 'Aspect Ratio' menu, used to choose the displayed aspect ratio of a video
+#: data/totem.ui:64
+msgctxt "Aspect ratio"
+msgid "4∶3 (TV)"
+msgstr "4∶3 (TV)"
+
+#. Translators: an entry in the 'Aspect Ratio' menu, used to choose the displayed aspect ratio of a video
+#: data/totem.ui:69
+msgctxt "Aspect ratio"
+msgid "16∶9 (Widescreen)"
+msgstr "16∶9 (geniş ekran)"
+
+#. Translators: an entry in the 'Aspect Ratio' menu, used to choose the displayed aspect ratio of a video
+#: data/totem.ui:74
+msgctxt "Aspect ratio"
+msgid "2.11∶1 (DVB)"
+msgstr "2.11∶1 (DVB)"
+
+#: data/totem.ui:82
+msgid "Switch An_gles"
+msgstr "_Bucağı dəyiş"
+
+#: data/totem.ui:103
+msgid "_Eject"
+msgstr "_Çıxart"
+
+#: data/totem.ui:114
+msgid "Languages"
+msgstr "Dillər"
+
+#: data/totem.ui:118 src/plugins/opensubtitles/opensubtitles.py:495
+msgid "Subtitles"
+msgstr "Altyazılar"
+
+#: data/totem.ui:121
+msgid "_Select Text Subtitles…"
+msgstr "Mətn altyazılarını _seç…"
+
+#: data/totem.ui:132
+msgid "_Repeat"
+msgstr "_Təkrarla"
+
+#: data/totem.ui:138
+msgid "_DVD Menu"
+msgstr "_DVD Menyusu"
+
+#: data/totem.ui:144
+msgid "_Title Menu"
+msgstr "_Başlıq Menyusu"
+
+#: data/totem.ui:149
+msgid "A_udio Menu"
+msgstr "_Səs menyusu"
+
+#: data/totem.ui:154
+msgid "_Angle Menu"
+msgstr "_Bucaq Menyusu"
+
+#: data/totem.ui:159
+msgid "_Chapter Menu"
+msgstr "_Bölüm menyusu"
+
+#: data/totem.ui:168
+msgid "Speed"
+msgstr "Sürət"
+
+#: data/uri.ui:5
+msgid "Add Web Video"
+msgstr "Veb video əlavə et"
+
+#: data/uri.ui:19
+msgid "Enter the _address of the file you would like to open:"
+msgstr "Açmaq istədiyiniz faylın _ünvanını daxil edin:"
+
+#: data/uri.ui:45 src/totem-uri.c:397 src/totem-uri.c:458 src/plugins/screenshot/totem-gallery.c:92 src/plugins/screenshot/totem-gallery-progress.c:101 src/plugins/skipto/totem-skipto.c:208
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: data/uri.ui:54 src/totem-uri.c:459
+msgid "_Add"
+msgstr "_Əlavə et"
+
+#: src/backend/bacon-video-widget.c:1418
+msgid "Password requested for RTSP server"
+msgstr "RTSP serveri üçün şifrə tələb olunur"
+
+#: src/backend/bacon-video-widget.c:3289
+msgid "Could not initialise OpenGL support"
+msgstr "OpenGL dəstəyini başlatmaq mümkün olmadı"
+
+#: src/backend/bacon-video-widget.c:3299
+msgid "The DVD device you specified seems to be invalid."
+msgstr "Göstərdiyiniz DVD qurğusu yararsız görünür."
+
+#: src/backend/bacon-video-widget.c:3303
+msgid "The VCD device you specified seems to be invalid."
+msgstr "Göstərdiyiniz VCD qurğusu yararsız görünür."
+
+#: src/backend/bacon-video-widget.c:3319
+msgid "The source seems encrypted and can’t be read. Are you trying to play an encrypted DVD without libdvdcss?"
+msgstr "Mənbə şifrələnmiş görünür və oxuna bilmir. Şifrələnmiş DVD-ni libdvdcss olmadan oxutmağa çalışırsınız?"
+
+#: src/backend/bacon-video-widget.c:3333
+msgid "The server you are trying to connect to is not known."
+msgstr "Qoşulmaq istədiyiniz server naməlumdur."
+
+#: src/backend/bacon-video-widget.c:3336
+msgid "The connection to this server was refused."
+msgstr "Bu serverə bağlantı rədd edildi."
+
+#: src/backend/bacon-video-widget.c:3339
+msgid "The specified movie could not be found."
+msgstr "Göstərilən film tapılmadı."
+
+#: src/backend/bacon-video-widget.c:3346
+msgid "The server refused access to this file or stream."
+msgstr "Server bu fayla və ya axına girişi rədd etdi."
+
+#: src/backend/bacon-video-widget.c:3352
+msgid "Authentication is required to access this file or stream."
+msgstr "Bu fayla və ya axına giriş üçün kimlik doğrulaması tələb olunur."
+
+#: src/backend/bacon-video-widget.c:3358
+msgid "SSL/TLS support is missing. Check your installation."
+msgstr "SSL/TLS dəstəyi yoxdur. Quraşdırmanızı yoxlayın."
+
+#: src/backend/bacon-video-widget.c:3365
+msgid "You are not allowed to open this file."
+msgstr "Bu faylı açmaq icazəniz yoxdur."
+
+#: src/backend/bacon-video-widget.c:3370
+msgid "This location is not a valid one."
+msgstr "Bu yer yararsızdır."
+
+#: src/backend/bacon-video-widget.c:3378
+msgid "The movie could not be read."
+msgstr "Filmi oxumaq mümkün olmadı."
+
+#: src/backend/bacon-video-widget.c:3384
+msgid "This file is encrypted and cannot be played back."
+msgstr "Bu fayl şifrələnib və oxudula bilməz."
+
+#: src/backend/bacon-video-widget.c:3390
+msgid "The file you tried to play is an empty file."
+msgstr "Oxutmağa çalışdığınız fayl boşdur."
+
+#. should be exactly one missing thing (source or converter)
+#: src/backend/bacon-video-widget.c:3414 src/backend/bacon-video-widget.c:3422
 #, c-format
-msgid "%d hour"
-msgid_plural "%d hours"
-msgstr[0] "%d saat"
+msgid "The playback of this movie requires a %s plugin which is not installed."
+msgid_plural ""
+"The playback of this movie requires the following plugins which are not installed:\n"
+"\n"
+"%s"
+msgstr[0] "Bu filmin oxudulması üçün quraşdırılmamış %s plagini tələb olunur."
+msgstr[1] ""
+"Bu filmin oxudulması üçün quraşdırılmamış bu plaginlər tələb olunur:\n"
+"\n"
+"%s"
 
-#: src/bacon-video-widget-properties.c:84
-#, c-format
-msgid "%d minute"
-msgid_plural "%d minutes"
-msgstr[0] "%d dəqiqə"
+#: src/backend/bacon-video-widget.c:3434
+msgid "This stream cannot be played. It’s possible that a firewall is blocking it."
+msgstr "Bu axını oxutmaq olmur. Ola bilsin ki, onu təhlükəsizlik divarı bloklayır."
 
-#: src/bacon-video-widget-properties.c:87
-#, c-format
-msgid "%d second"
-msgid_plural "%d seconds"
-msgstr[0] "%d saniyə"
+#: src/backend/bacon-video-widget.c:3437
+msgid "An audio or video stream is not handled due to missing codecs. You might need to install additional plugins to be able to play some types of movies"
+msgstr "Kodeklər çatışmadığı üçün səs və ya video axını emal edilmir. Bəzi film növlərini oxutmaq üçün əlavə plaginlər quraşdırmalı ola bilərsiniz"
 
-#  hour:minutes:seconds
+#: src/backend/bacon-video-widget.c:3448
+msgid "This file cannot be played over the network. Try downloading it locally first."
+msgstr "Bu fayl şəbəkə üzərindən oxudula bilməz. Əvvəlcə onu kompüterinizə endirin."
+
+#: src/backend/bacon-video-widget.c:5044
+msgid "Surround"
+msgstr "Çoxkanallı"
+
+#: src/backend/bacon-video-widget.c:5046
+msgid "Mono"
+msgstr "Mono"
+
+#: src/backend/bacon-video-widget.c:5316
+msgid "Media contains no supported video streams."
+msgstr "Mediada dəstəklənən video axını yoxdur."
+
+#: src/backend/bacon-video-widget.c:5576
+msgid "Some necessary plug-ins are missing. Make sure that the program is correctly installed."
+msgstr "Bəzi zəruri plaginlər çatışmır. Proqramın düzgün quraşdırıldığını yoxlayın."
+
+#. translators: Unknown time
+#: src/gst/totem-time-helpers.c:45
+msgid "--:--"
+msgstr "--:--"
+
 #. hour:minutes:seconds
-#: src/bacon-video-widget-properties.c:93
+#. Translators: This is a time format, like "9:05:02" for 9
+#. * hours, 5 minutes, and 2 seconds. You may change ":" to
+#. * the separator that your locale uses or use "%Id" instead
+#. * of "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:81 src/plugins/skipto/totem-time-entry.c:58
 #, c-format
-msgid "%s %s %s"
-msgstr "%s %s %s"
+msgctxt "long time format"
+msgid "%d:%02d:%02d"
+msgstr "%d:%02d:%02d"
 
-#  minutes:seconds
+#. hour:minutes:seconds.msecs
+#. Translators: This is a time format, like "9:05:02.050" for 9
+#. * hours, 5 minutes, 2 seconds and 50 milliseconds. You may change ":" to
+#. * the separator that your locale uses or use "%Id" instead
+#. * of "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:89
+#, c-format
+msgctxt "long time format"
+msgid "%d:%02d:%02d.%03d"
+msgstr "%d:%02d:%02d.%03d"
+
+#. -hour:minutes:seconds
+#. Translators: This is a time format, like "-9:05:02" for 9
+#. * hours, 5 minutes, and 2 seconds playback remaining. You may
+#. * change ":" to the separator that your locale uses or use
+#. * "%Id" instead of "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:99
+#, c-format
+msgctxt "long time format"
+msgid "-%d:%02d:%02d"
+msgstr "-%d:%02d:%02d"
+
+#. -hour:minutes:seconds.msecs
+#. Translators: This is a time format, like "-9:05:02.050" for 9
+#. * hours, 5 minutes, 2 seconds and 50 milliseconds playback remaining. You may
+#. * change ":" to the separator that your locale uses or use
+#. * "%Id" instead of "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:107
+#, c-format
+msgctxt "long time format"
+msgid "-%d:%02d:%02d.%03d"
+msgstr "-%d:%02d:%02d.%03d"
+
+#. -minutes:seconds
+#. Translators: This is a time format, like "-5:02" for 5
+#. * minutes and 2 seconds playback remaining. You may change
+#. * ":" to the separator that your locale uses or use "%Id"
+#. * instead of "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:120
+#, c-format
+msgctxt "short time format"
+msgid "-%d:%02d"
+msgstr "-%d:%02d"
+
+#. -minutes:seconds.msec
+#. Translators: This is a time format, like "-5:02.050" for 5
+#. * minutes 2 seconds and 50 milliseconds playback remaining. You may change
+#. * ":" to the separator that your locale uses or use "%Id"
+#. * instead of "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:128
+#, c-format
+msgctxt "short time format"
+msgid "-%d:%02d.%03d"
+msgstr "-%d:%02d.%03d"
+
+#. minutes:seconds.msec
+#. Translators: This is a time format, like "5:02" for 5
+#. * minutes 2 seconds and 50 milliseconds. You may change ":" to the
+#. * separator that your locale uses or use "%Id" instead of
+#. * "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:139
+#, c-format
+msgctxt "short time format"
+msgid "%d:%02d.%03d"
+msgstr "%d:%02d.%03d"
+
 #. minutes:seconds
-#: src/bacon-video-widget-properties.c:96
+#. Translators: This is a time format, like "5:02" for 5
+#. * minutes and 2 seconds. You may change ":" to the
+#. * separator that your locale uses or use "%Id" instead of
+#. * "%d" if your locale uses localized digits.
+#: src/gst/totem-time-helpers.c:148
 #, c-format
-msgid "%s %s"
-msgstr "%s %s"
+msgctxt "short time format"
+msgid "%d:%02d"
+msgstr "%d:%02d"
 
-#. seconds
-#: src/bacon-video-widget-properties.c:99
+#: src/grilo.ui:7
+msgid "Select All"
+msgstr "Hamısını seç"
+
+#: src/grilo.ui:12
+msgid "Select None"
+msgstr "Heç birini seçmə"
+
+#: src/totem.c:52
+msgid "Videos Preview"
+msgstr "Videolar önbaxışı"
+
+#. Translators: The first string is "Filename" (as translated); the second is an actual filename.
+#. The third string is "Resolution" (as translated); the fourth and fifth are screenshot height and width, respectively.
+#. The sixth string is "Duration" (as translated); the seventh is the movie duration in words.
+#: src/totem-gallery-thumbnailer.c:631
 #, c-format
-msgid "%s"
-msgstr "%s"
+msgid ""
+"<b>%s</b>: %s\n"
+"<b>%s</b>: %d×%d\n"
+"<b>%s</b>: %s"
+msgstr ""
+"<b>%s</b>: %s\n"
+"<b>%s</b>: %d×%d\n"
+"<b>%s</b>: %s"
 
-#. Duration
-#: src/bacon-video-widget-properties.c:139
-msgid "0 second"
-msgstr "0 saniyə"
+#: src/totem-gallery-thumbnailer.c:632
+msgid "Filename"
+msgstr "Fayl adı"
 
-#: src/bacon-video-widget-properties.c:224
+#: src/totem-gallery-thumbnailer.c:634
+msgid "Resolution"
+msgstr "İcazə"
+
+#: src/totem-gallery-thumbnailer.c:637
+msgid "Duration"
+msgstr "Müddət"
+
+#: src/totem-grilo.c:289
 #, c-format
-msgid "%d frames per second"
-msgstr "saniyədə %d kadr"
+msgid "Season %d Episode %d"
+msgstr "Mövsüm %d, seriya %d"
 
-#: src/bacon-video-widget-properties.c:242
+#. translators: The first item is the show name, for example:
+#. * Boardwalk Empire (Season 1 Episode 1)
+#: src/totem-grilo.c:326
+#, c-format
+msgid "%s (Season %d Episode %d)"
+msgstr "%s (Mövsüm %d, seriya %d)"
+
+#: src/totem-grilo.c:688
+msgid "Browse Error"
+msgstr "Bələdçi xətası"
+
+#: src/totem-grilo.c:838
+msgid "Search Error"
+msgstr "Axtarış xətası"
+
+#: src/totem-grilo.c:1331
+msgid "Local"
+msgstr "Yerli"
+
+#: src/totem-grilo.c:1934
+msgid "Channels"
+msgstr "Kanallar"
+
+#: src/totem-main-toolbar.c:129 src/totemmaintoolbar.ui:121
+msgid "Click on items to select them"
+msgstr "Seçmək üçün elementlərə klikləyin"
+
+#: src/totem-main-toolbar.c:135
+#, c-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "%d seçilib"
+msgstr[1] "%d seçilib"
+
+#: src/totem-main-toolbar.c:156
+#, c-format
+msgid "Results for “%s”"
+msgstr "“%s” üçün nəticələr"
+
+#: src/totemmaintoolbar.ui:18
+msgid "Back"
+msgstr "Geri"
+
+#: src/totemmaintoolbar.ui:44
+msgid "Select"
+msgstr "Seç"
+
+#: src/totemmaintoolbar.ui:69 src/totemmaintoolbar.ui:72
+msgid "Cancel"
+msgstr "İmtina et"
+
+#: src/totemmaintoolbar.ui:90
+msgid "Search"
+msgstr "Axtar"
+
+#: src/totem-menu.c:436
+msgid "Audio Track"
+msgstr "Səs cığırı"
+
+#: src/totem-menu.c:439
+msgid "Subtitle"
+msgstr "Altyazı"
+
+#. Translators: an entry in the "Languages" menu, used to choose the audio language of a DVD
+#: src/totem-menu.c:475
+msgctxt "Language"
+msgid "Auto"
+msgstr "Avtomatik"
+
+#. Translators: an entry in the "Subtitles" menu, used to choose the subtitle language of a DVD
+#: src/totem-menu.c:478
+msgid "None"
+msgstr "Heç biri"
+
+#: src/totem-object.c:1436 src/totem-options.c:51
+msgid "Pause"
+msgstr "Fasilə ver"
+
+#: src/totem-object.c:1442 src/totem-object.c:1450 src/totem-options.c:50 src/totemselectiontoolbar.ui:43
+msgid "Play"
+msgstr "Oxut"
+
+#: src/totem-object.c:1518 src/totem-object.c:1546 src/totem-object.c:2132
+#, c-format
+msgid "Videos could not play “%s”."
+msgstr "Videolar “%s” oxuda bilmədi."
+
+#: src/totem-object.c:2304
+msgid "Videos could not display the help contents."
+msgstr "Videolar kömək məzmununu göstərə bilmədi."
+
+#: src/totem-object.c:2565
+msgid "An error occurred"
+msgstr "Xəta baş verdi"
+
+#: src/totem-object.c:3966
+msgid "Previous Chapter/Movie"
+msgstr "Əvvəlki bölüm/film"
+
+#: src/totem-object.c:3972
+msgid "Play / Pause"
+msgstr "Oxut/Fasilə ver"
+
+#: src/totem-object.c:3978
+msgid "Next Chapter/Movie"
+msgstr "Növbəti bölüm/film"
+
+#: src/totem-object.c:4202
+msgid "Videos could not startup."
+msgstr "Videolar başlaya bilmədi."
+
+#: src/totem-object.c:4203 src/plugins/screenshot/totem-screenshot-plugin.c:177
+msgid "No reason."
+msgstr "Səbəb yoxdur."
+
+#: src/totem-options.c:49
+msgid "Play/Pause"
+msgstr "Başlat/Fasilə ver"
+
+#: src/totem-options.c:52
+msgid "Next"
+msgstr "Növbəti"
+
+#: src/totem-options.c:53
+msgid "Previous"
+msgstr "Əvvəlki"
+
+#: src/totem-options.c:54
+msgid "Seek Forwards"
+msgstr "İrəli keç"
+
+#: src/totem-options.c:55
+msgid "Seek Backwards"
+msgstr "Geri keç"
+
+#: src/totem-options.c:56
+msgid "Volume Up"
+msgstr "Səsi artır"
+
+#: src/totem-options.c:57
+msgid "Volume Down"
+msgstr "Səsi azalt"
+
+#: src/totem-options.c:58
+msgid "Mute sound"
+msgstr "Səsi söndür"
+
+#: src/totem-options.c:59
+msgid "Toggle Fullscreen"
+msgstr "Tam ekranı aç/bağla"
+
+#: src/totem-options.c:60
+msgid "Quit"
+msgstr "Çıx"
+
+#: src/totem-options.c:61
+msgid "Enqueue"
+msgstr "Növbəyə əlavə et"
+
+#: src/totem-options.c:62
+msgid "Replace"
+msgstr "Əvəz et"
+
+#: src/totem-options.c:63
+msgid "Seek"
+msgstr "Mövqeyə keç"
+
+#: src/totem-options.c:64
+msgid "Show version information and exit"
+msgstr "Versiya məlumatını göstər və çıx"
+
+#: src/totem-options.c:65
+msgid "Movies to play"
+msgstr "Oxudulacaq filmlər"
+
+#: src/totem-options.c:100
+msgid "Can’t enqueue and replace at the same time"
+msgstr "Eyni vaxtda növbəyə əlavə etmək və əvəz etmək olmur"
+
+#. This is "Title 3", where title is a DVD title
+#. * Note: NOT a DVD chapter
+#: src/totem-playlist.c:233
+#, c-format
+msgid "Title %d"
+msgstr "Başlıq %d"
+
+#: src/totem-playlist.c:1030
+#, c-format
+msgid "The playlist “%s” could not be parsed. It might be damaged."
+msgstr "“%s” oxutma siyahısını təhlil etmək mümkün olmadı. O, zədələnmiş ola bilər."
+
+#: src/totem-preferences-dialog.c:192
+msgid "Configure Plugins"
+msgstr "Plaginləri tənzimlə"
+
+#: src/totem-preferences-dialog.c:195 src/plugins/opensubtitles/opensubtitles.ui:138
+msgid "_Close"
+msgstr "_Bağla"
+
+#: src/totemselectiontoolbar.ui:15
+msgid "Add to Favourites"
+msgstr "Sevimlilərə əlavə et"
+
+#: src/totemselectiontoolbar.ui:40
+msgctxt "button"
+msgid "Play"
+msgstr "Oxut"
+
+#: src/totemselectiontoolbar.ui:60 src/totemselectiontoolbar.ui:63
+msgid "Shuffle"
+msgstr "Qarışdır"
+
+#: src/totemselectiontoolbar.ui:80 src/totemselectiontoolbar.ui:83
+msgid "Delete"
+msgstr "Sil"
+
+#: src/totem-subtitle-encoding.c:156
+msgid "Current Locale"
+msgstr "Cari lokal"
+
+#: src/totem-subtitle-encoding.c:159 src/totem-subtitle-encoding.c:161 src/totem-subtitle-encoding.c:163 src/totem-subtitle-encoding.c:165
+msgid "Arabic"
+msgstr "Ərəb"
+
+#: src/totem-subtitle-encoding.c:168
+msgid "Armenian"
+msgstr "Erməni"
+
+#: src/totem-subtitle-encoding.c:171 src/totem-subtitle-encoding.c:173 src/totem-subtitle-encoding.c:175
+msgid "Baltic"
+msgstr "Baltik"
+
+#: src/totem-subtitle-encoding.c:178
+msgid "Celtic"
+msgstr "Kelt"
+
+#: src/totem-subtitle-encoding.c:181 src/totem-subtitle-encoding.c:183 src/totem-subtitle-encoding.c:185 src/totem-subtitle-encoding.c:187
+msgid "Central European"
+msgstr "Mərkəzi Avropa"
+
+#: src/totem-subtitle-encoding.c:190 src/totem-subtitle-encoding.c:192 src/totem-subtitle-encoding.c:194 src/totem-subtitle-encoding.c:196
+msgid "Chinese Simplified"
+msgstr "Sadələşdirilmiş Çin"
+
+#: src/totem-subtitle-encoding.c:199 src/totem-subtitle-encoding.c:201 src/totem-subtitle-encoding.c:203
+msgid "Chinese Traditional"
+msgstr "Ənənəvi Çin"
+
+#: src/totem-subtitle-encoding.c:206
+msgid "Croatian"
+msgstr "Xorvat"
+
+#: src/totem-subtitle-encoding.c:209 src/totem-subtitle-encoding.c:211 src/totem-subtitle-encoding.c:213 src/totem-subtitle-encoding.c:215 src/totem-subtitle-encoding.c:217 src/totem-subtitle-encoding.c:219
+msgid "Cyrillic"
+msgstr "Kiril"
+
+#: src/totem-subtitle-encoding.c:222
+msgid "Cyrillic/Russian"
+msgstr "Kiril/Rus"
+
+#: src/totem-subtitle-encoding.c:225 src/totem-subtitle-encoding.c:227
+msgid "Cyrillic/Ukrainian"
+msgstr "Kiril/Ukrayna"
+
+#: src/totem-subtitle-encoding.c:230
+msgid "Georgian"
+msgstr "Gürcü"
+
+#: src/totem-subtitle-encoding.c:233 src/totem-subtitle-encoding.c:235 src/totem-subtitle-encoding.c:237
+msgid "Greek"
+msgstr "Yunan"
+
+#: src/totem-subtitle-encoding.c:240
+msgid "Gujarati"
+msgstr "Qucarati"
+
+#: src/totem-subtitle-encoding.c:243
+msgid "Gurmukhi"
+msgstr "Qurmuxi"
+
+#: src/totem-subtitle-encoding.c:246 src/totem-subtitle-encoding.c:248 src/totem-subtitle-encoding.c:250 src/totem-subtitle-encoding.c:252
+msgid "Hebrew"
+msgstr "İvrit"
+
+#: src/totem-subtitle-encoding.c:255
+msgid "Hebrew Visual"
+msgstr "İvrit (vizual)"
+
+#: src/totem-subtitle-encoding.c:258
+msgid "Hindi"
+msgstr "Hind"
+
+#: src/totem-subtitle-encoding.c:261
+msgid "Icelandic"
+msgstr "İsland"
+
+#: src/totem-subtitle-encoding.c:264 src/totem-subtitle-encoding.c:266 src/totem-subtitle-encoding.c:268
+msgid "Japanese"
+msgstr "Yapon"
+
+#: src/totem-subtitle-encoding.c:271 src/totem-subtitle-encoding.c:273 src/totem-subtitle-encoding.c:275 src/totem-subtitle-encoding.c:277
+msgid "Korean"
+msgstr "Koreya"
+
+#: src/totem-subtitle-encoding.c:280
+msgid "Nordic"
+msgstr "Skandinaviya"
+
+#: src/totem-subtitle-encoding.c:283
+msgid "Persian"
+msgstr "Fars"
+
+#: src/totem-subtitle-encoding.c:286 src/totem-subtitle-encoding.c:288
+msgid "Romanian"
+msgstr "Rumın"
+
+#: src/totem-subtitle-encoding.c:291
+msgid "South European"
+msgstr "Cənubi Avropa"
+
+#: src/totem-subtitle-encoding.c:294
+msgid "Thai"
+msgstr "Tay"
+
+#: src/totem-subtitle-encoding.c:297 src/totem-subtitle-encoding.c:299 src/totem-subtitle-encoding.c:301 src/totem-subtitle-encoding.c:303
+msgid "Turkish"
+msgstr "Türk"
+
+#: src/totem-subtitle-encoding.c:306 src/totem-subtitle-encoding.c:308 src/totem-subtitle-encoding.c:310 src/totem-subtitle-encoding.c:312 src/totem-subtitle-encoding.c:314
+msgid "Unicode"
+msgstr "Unicode"
+
+#: src/totem-subtitle-encoding.c:317 src/totem-subtitle-encoding.c:319 src/totem-subtitle-encoding.c:321 src/totem-subtitle-encoding.c:323 src/totem-subtitle-encoding.c:325
+msgid "Western"
+msgstr "Qərb"
+
+#: src/totem-subtitle-encoding.c:328 src/totem-subtitle-encoding.c:330 src/totem-subtitle-encoding.c:332
+msgid "Vietnamese"
+msgstr "Vyetnam"
+
+#: src/totem-uri.c:325
+msgid "All files"
+msgstr "Bütün fayllar"
+
+#: src/totem-uri.c:331
+msgid "Video files"
+msgstr "Video fayllar"
+
+#: src/totem-uri.c:342
+msgid "Subtitle files"
+msgstr "Altyazı faylları"
+
+#: src/totem-uri.c:394
+msgid "Select Text Subtitles"
+msgstr "Mətn altyazılarını seçin"
+
+#: src/totem-uri.c:398
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/totem-uri.c:455
+msgid "Add Videos"
+msgstr "Video əlavə et"
+
+#: src/plugins/autoload-subtitles/autoload-subtitles.plugin.desktop.in:5
+msgid "Autoload Subtitles"
+msgstr "Altyazıların avtomatik yüklənməsi"
+
+#: src/plugins/autoload-subtitles/autoload-subtitles.plugin.desktop.in:6
+msgid "Autoloads text subtitles"
+msgstr "Mətn altyazılarını avtomatik yükləyir"
+
+#: src/plugins/im-status/totem-im-status.plugin.desktop.in:5
+msgid "Instant Messenger Status"
+msgstr "Ani mesajlaşma vəziyyəti"
+
+#: src/plugins/im-status/totem-im-status.plugin.desktop.in:6
+msgid "Set your Instant Messenger status to away when a movie is playing"
+msgstr "Film oxudulanda ani mesajlaşma vəziyyətinizi “uzaqda” edin"
+
+#: src/plugins/mpris/mpris.plugin.desktop.in:4
+msgid "MPRIS D-Bus Interface"
+msgstr "MPRIS D-Bus interfeysi"
+
+#: src/plugins/mpris/mpris.plugin.desktop.in:5
+msgid "Send notifications of currently-playing videos and allow remote control using MPRIS."
+msgstr "Hazırda oxudulan videolar haqqında bildirişlər göndər və MPRIS ilə uzaqdan idarəetməyə icazə ver."
+
+#: src/plugins/open-directory/open-directory.plugin.desktop.in:5
+msgid "Open directory"
+msgstr "Kataloqu aç"
+
+#: src/plugins/open-directory/open-directory.plugin.desktop.in:6
+msgid "Open the directory of the currently playing movie"
+msgstr "Hazırda oxudulan filmin kataloqunu aç"
+
+#: src/plugins/open-directory/totem-open-directory.c:166
+msgid "Open Containing Folder"
+msgstr "Yerləşdiyi qovluğu aç"
+
+#: src/plugins/opensubtitles/opensubtitles.plugin.desktop.in:5
+msgid "Subtitle Downloader"
+msgstr "Altyazı endirici"
+
+#: src/plugins/opensubtitles/opensubtitles.plugin.desktop.in:6
+msgid "Look for subtitles for the currently playing movie"
+msgstr "Hazırda oxudulan film üçün altyazı axtar"
+
+#: src/plugins/opensubtitles/opensubtitles.py:49
+msgid "Brazilian Portuguese"
+msgstr "Braziliya portuqal dili"
+
+#: src/plugins/opensubtitles/opensubtitles.py:191
+msgid "Searching for subtitles…"
+msgstr "Altyazılar axtarılır…"
+
+#: src/plugins/opensubtitles/opensubtitles.py:235 src/plugins/opensubtitles/opensubtitles.py:632
+msgid "Downloading the subtitles…"
+msgstr "Altyazılar endirilir…"
+
+#: src/plugins/opensubtitles/opensubtitles.py:298
+msgid "Could not contact the OpenSubtitles website"
+msgstr "OpenSubtitles saytı ilə əlaqə qurmaq mümkün olmadı"
+
+#: src/plugins/opensubtitles/opensubtitles.py:330 src/plugins/opensubtitles/opensubtitles.py:343 src/plugins/opensubtitles/opensubtitles.py:361
+msgid "Could not contact the OpenSubtitles website."
+msgstr "OpenSubtitles saytı ilə əlaqə qurmaq mümkün olmadı."
+
+#: src/plugins/opensubtitles/opensubtitles.py:349
+msgid "No results found."
+msgstr "Nəticə tapılmadı."
+
+#. translators comment:
+#. This is the file-type of the subtitle file detected
+#: src/plugins/opensubtitles/opensubtitles.py:501
+msgid "Format"
+msgstr "Format"
+
+#. translators comment:
+#. This is a rating of the quality of the subtitle
+#: src/plugins/opensubtitles/opensubtitles.py:506
+msgid "Rating"
+msgstr "Qiymətləndirmə"
+
+#. pylint: disable=no-member
+#: src/plugins/opensubtitles/opensubtitles.py:550
+msgid "_Download Movie Subtitles…"
+msgstr "Film altyazılarını _endir…"
+
+#: src/plugins/opensubtitles/opensubtitles.py:589
+msgid "Searching subtitles…"
+msgstr "Altyazılar axtarılır…"
+
+#: src/plugins/opensubtitles/opensubtitles.ui:27
+msgid "Download Movie Subtitles"
+msgstr "Film altyazılarını endir"
+
+#: src/plugins/opensubtitles/opensubtitles.ui:43
+msgid "Subtitle _language:"
+msgstr "Altyazı _dili:"
+
+#: src/plugins/opensubtitles/opensubtitles.ui:124
+msgid "_Play with Subtitle"
+msgstr "Altyazı ilə _oxut"
+
+#: src/plugins/opensubtitles/org.gnome.totem.plugins.opensubtitles.gschema.xml.in:6
+msgid "Subtitle language"
+msgstr "Altyazı dili"
+
+#: src/plugins/opensubtitles/org.gnome.totem.plugins.opensubtitles.gschema.xml.in:7
+msgid "The language to search for subtitles for movies in."
+msgstr "Film altyazılarının axtarılacağı dil."
+
+#: src/plugins/properties/movie-properties.plugin.desktop.in:5
+msgid "Movie Properties"
+msgstr "Filmin xüsusiyyətləri"
+
+#: src/plugins/properties/movie-properties.plugin.desktop.in:6
+msgid "Adds movie properties menu item"
+msgstr "Filmin xüsusiyyətləri menyu elementini əlavə edir"
+
+#: src/plugins/properties/totem-movie-properties.c:150
+#, c-format
+msgid "%d × %d"
+msgstr "%d × %d"
+
+#: src/plugins/properties/totem-movie-properties.c:153 src/plugins/properties/totem-movie-properties.c:164
 #, c-format
 msgid "%d kbps"
 msgstr "%d kbps"
 
-#: src/bacon-video-widget-xine.c:687
-#, c-format
-msgid ""
-"Couldn't load the '%s' audio driver\n"
-"Check that the device is not busy."
-msgstr ""
-"'%s' audio sürücüsü yüklənə bilmədi\n"
-"Avadanlığın məşqul olub olmadığını yoxlayın."
-
-#: src/bacon-video-widget-xine.c:1180 src/bacon-video-widget-xine.c:1611
-msgid ""
-"No video output is available. Make sure that the program is correctly "
-"installed."
-msgstr "Heç bir video çıxış tapıla bilmədi. Xahiş edirik Totem-in düzgün qurulduğunu yoxlayın."
-
-#: src/bacon-video-widget-xine.c:1287
-msgid "The server you are trying to connect to is not known."
-msgstr "Bağlanmaq istədiyiniz verici namə'lumdur."
-
-#: src/bacon-video-widget-xine.c:1290
-#, c-format
-msgid "The device name you specified (%s) seems to be invalid."
-msgstr "Verdiyiniz avadanlıq adı (%s) hökmsüz görünür."
-
-#: src/bacon-video-widget-xine.c:1293
-#, c-format
-msgid "The server you are trying to connect to (%s) is unreachable."
-msgstr "Bağlanmaq istədiyiniz vericiyə (%s) yetişilə bilmir."
-
-#: src/bacon-video-widget-xine.c:1296
-msgid "The connection to this server was refused."
-msgstr "Bu vericiyə bağlantı qəbul edilmədi."
-
-#: src/bacon-video-widget-xine.c:1299
-msgid "The specified movie could not be found."
-msgstr "Bildirilən film tapıla bilmədi."
-
-#: src/bacon-video-widget-xine.c:1302
-msgid "The movie could not be read."
-msgstr "Film oxuna bilmədi."
-
-#: src/bacon-video-widget-xine.c:1305
-#, c-format
-msgid "A problem occured while loading a library or a decoder (%s)."
-msgstr "(%s) kitabxanası ya da dekoderi açılarkən xəta yarandı."
-
-#: src/bacon-video-widget-xine.c:1309
-msgid ""
-"The source seems encrypted, and can't be read. Are you trying to play an "
-"encrypted DVD without libdvdcss?"
-msgstr ""
-"Mənbə şifrələnib və oxuna bilmir. Şifrələnmiş DVD'ni libdvdcss'siz oxudmağa "
-"çalışırsınız?"
-
-#: src/bacon-video-widget-xine.c:1311
-msgid "This file is encrypted and cannot be played back."
-msgstr "Bu film şifrələnibdir və oxuna bilmir."
-
-#: src/bacon-video-widget-xine.c:1314
-msgid "For security reasons, this movie can not be played back."
-msgstr "Təhlükəsizlik səbəpləriylə bu film göstərilə bilmir."
-
-#: src/bacon-video-widget-xine.c:1318
-msgid "The audio device is busy. Is another application using it?"
-msgstr "Səs avadanlığı məşğuldur. Başqa bir proqram onu işlədirmi?"
-
-#: src/bacon-video-widget-xine.c:1322
-msgid "You are not allowed to open this file."
-msgstr "Bu faylı açmağa səlahiyyətiniz yoxdur."
-
-#: src/bacon-video-widget-xine.c:1324
-msgid "The server refused access to this file or stream."
-msgstr "Verici bu fayla yetişməyə icazə vermir."
-
-#: src/bacon-video-widget-xine.c:1450
-msgid "There is no plugin to handle this movie."
-msgstr "Bu filmi göstərə bilmək üçün lazım olan əlavə yoxdur."
-
-#: src/bacon-video-widget-xine.c:1454
-msgid "This movie is broken and can not be played further."
-msgstr "Bu film pozuqdur və daha irəliyə oxuna bilməz."
-
-#: src/bacon-video-widget-xine.c:1458
-msgid "This location is not a valid one."
-msgstr "Bu mövqe səhvdir."
-
-#: src/bacon-video-widget-xine.c:1462
-msgid "This movie could not be opened."
-msgstr "Bu film açıla bilmədi."
-
-#: src/bacon-video-widget-xine.c:1465
-msgid "Generic Error."
-msgstr "Ümumi Xəta."
-
-#: src/bacon-video-widget-xine.c:1908
-#, c-format
-msgid ""
-"Video codec '%s' is not handled. You might need to install additional "
-"plugins to be able to play some types of movies"
-msgstr ""
-"'%s' video kodeki oxuna bilmir. Bəzi növ filmləri izləyə bilmək üçün "
-"əlavələr endirib qurmalısınız."
-
-#: src/bacon-video-widget-xine.c:1928
-msgid "This is an audio-only file, and there is no audio output available."
-msgstr "Bu ancaq-audio faylıdır və mövcud audio çıxış yoxdur."
-
-#: src/bacon-video-widget-xine.c:3403
-msgid "Movie is not playing."
-msgstr "Film ifada deyil."
-
-#: src/bacon-video-widget-xine.c:3411
-msgid "No video to capture."
-msgstr "Görünüşü alınacaq video yoxdur."
-
-#: src/bacon-video-widget-xine.c:3418
-msgid "Video codec is not handled."
-msgstr "Video kodek qurulu deyil."
-
-#: src/cd-drive.c:573
-#, c-format
-msgid "Unnamed SCSI CD-ROM (%s)"
-msgstr "Adsız SCSI CD-ROM (%s)"
-
-#: src/cd-drive.c:1151
-msgid "File image"
-msgstr "Fayl rəsmi"
-
-#. disp = gnome_vfs_unescape_string_for_display (totem->mrl);
-#: src/totem-mozilla-viewer.c:59 src/totem.c:378 src/totem.c:406
-#: src/totem.c:831 src/totem.c:939
-#, c-format
-msgid "Totem could not play '%s'."
-msgstr "Totem '%s' faylını oxuya bilmədi."
-
-#: src/totem-mozilla-viewer.c:91 src/totem-mozilla-viewer.c:98
-msgid "Couldn't load the main interface (mozilla-viewer.glade)."
-msgstr "Əsas ara üz (mozilla-viewer.glade) yüklənə bilmədi."
-
-#: src/totem-mozilla-viewer.c:91 src/totem-mozilla-viewer.c:98
-msgid "Make sure that the Totem plugin is properly installed."
-msgstr "Totem-in düzgün quraşdırıldığını yoxlayın."
-
-#: src/totem-mozilla-viewer.c:109
-msgid "The Totem plugin could not startup."
-msgstr "Totem əlavəsi başlaya bilmədi."
-
-#: src/totem-mozilla-viewer.c:109 src/totem.c:3366
-msgid "No reason."
-msgstr "Səbəb bildirilmədi."
-
-#: src/totem-mozilla-viewer.c:141 src/totem.c:3661
-msgid "Could not initialise the thread-safe libraries."
-msgstr "Thread-safe kitabxanaları başladıla bilmədi."
-
-#: src/totem-mozilla-viewer.c:141
-msgid "Verify your system installation. The Totem plugin will now exit."
-msgstr "Sistem qurğularınızı yoxlayın. Totem əlavəsi indi bağlanacaqdır."
-
-#: src/totem-playlist.c:299
-msgid "Could not save the playlist"
-msgstr "Çalğı siyahısı qeyd edilə bilmədi"
-
-#: src/totem-playlist.c:573 src/totem.c:1574
-msgid "Select files"
-msgstr "Faylları seç"
-
-#: src/totem-playlist.c:754
-msgid "Save playlist"
-msgstr "Çalğı siyahısını qeyd et"
-
-#: src/totem-playlist.c:799
-#, c-format
-msgid ""
-"A file named '%s' already exists.\n"
-"Are you sure you want to overwrite it?"
-msgstr ""
-"'%s' adlı fayl onsuz da mövcuddur.\n"
-"Üstündən qeyd etmək istəyirsiniz?"
-
-#: src/totem-playlist.c:984
-msgid "Filename"
-msgstr "Fayl adı"
-
-#: src/totem-pl-parser.c:185
-#, c-format
-msgid "Couldn't write parser: %s"
-msgstr "Oxuyucu yazıla bilmədi: %s"
-
-#: src/totem-pl-parser.c:249
-#, c-format
-msgid "Couldn't open parser: %s"
-msgstr "Oxuyucu açıla bilmədi: %s"
-
-#: src/totem-preferences.c:82
-msgid ""
-"It seems you are running Totem remotely.\n"
-"Are you sure you want to enable the visual effects?"
-msgstr ""
-"Görünən odur ki Totem-i uzaqdan işlədirsiniz.\n"
-"Həqiqətən də əyani effektləri fəallaşdırmaq istəyirsiniz?"
-
-#: src/totem-preferences.c:135
-msgid ""
-"The change of this setting will only take effect for the next movie, or when "
-"Totem is restarted"
-msgstr ""
-"Bu qurğunun dəyişdirilməsi ancaq bir sonrakı filmdə ya da Totem yenidən "
-"başladılanda fəal olacaq"
-
-#: src/totem-preferences.c:179
-msgid "Switching on or off this type of TV-Out requires a restart to take effect."
-msgstr ""
-"Bu cür TV-Out'un bağlanıb açılması proqramın yenidən başladılmasını məcburi "
-"qılır."
-
-#: src/totem-preferences.c:312
-msgid "Totem could not start the file manager."
-msgstr "Totem fayl idarəçisini başlada bilmədi."
-
-#: src/totem-preferences.c:340
-msgid "Changing the visuals effect type will require a restart to take effect."
-msgstr ""
-"Əyani effektin dəyişdirilməsi proqramın yenidən başladılmasını məcburi qıla "
-"bilər."
-
-#: src/totem-properties-page.c:123
-msgid "URI currently displayed"
-msgstr "Hazırda göstərilən URI"
-
-#: src/totem-properties-page.c:193
-msgid "Video and Audio information properties page"
-msgstr "Video və Audio xassələri mə'lumat səhifəsi"
-
-#: src/totem-screenshot.c:146 src/totem-screenshot.c:157
-#, c-format
-msgid "Screenshot%d.png"
-msgstr "Foto%d.png"
-
-#: src/totem-screenshot.c:199
-#, c-format
-msgid "File '%s' already exists."
-msgstr "'%s' faylı onsuzda mövcuddur."
-
-#: src/totem-screenshot.c:201
-msgid "The screenshot was not saved"
-msgstr "Ekran görüntüsü qeyd edilmədi"
-
-#: src/totem-screenshot.c:212
-msgid "There was an error saving the screenshot."
-msgstr "Ekran görüntüsü qeyd edilirkən xəta yarandı."
-
-#: src/totem-statusbar.c:138
-msgid "Shadow type"
-msgstr "Kölgələmə növü"
-
-#: src/totem-statusbar.c:139
-msgid "Style of bevel around the statusbar text"
-msgstr "Vəziyyət çubuğu mətni ətrafındakı qabartma sahə tərzi"
-
-#: src/totem-statusbar.c:171 src/totem.c:322 src/totem.c:691
-msgid "Stopped"
-msgstr "Dayandırılıb"
-
-#: src/totem-statusbar.c:180
-msgid "0:00 / 0:00"
-msgstr "0:00 / 0:00"
-
-#: src/totem-statusbar.c:208
-#, c-format
-msgid "%s (Streaming)"
-msgstr "%s (Axın)"
-
-#: src/totem-statusbar.c:216
-msgid "Seek to"
-msgstr "Buraya sar"
-
-#: src/totem-statusbar.c:278
-msgid "Buffering"
-msgstr "Bufferlənir"
-
-#  hour:minutes:seconds
-#. eg: 75 %
-#: src/totem-statusbar.c:281
-#, c-format
-msgid "%d %%"
-msgstr "%d %%"
-
-#: src/totem.c:78
-msgid "Backend options"
-msgstr "Bəkend qurğuları"
-
-#: src/totem.c:79
-msgid "Enable debug"
-msgstr "Xəta ayırılmasını fəallaşdır"
-
-#: src/totem.c:83
-msgid "Seek Forwards"
-msgstr "İrəliyə Doğru Sar"
-
-#: src/totem.c:84
-msgid "Seek Backwards"
-msgstr "Geriyə Doğru Sar"
-
-#: src/totem.c:85
-msgid "Volume Up"
-msgstr "Səsi Artır"
-
-#: src/totem.c:86
-msgid "Volume Down"
-msgstr "Səsi Azalt"
-
-#: src/totem.c:87
-msgid "Toggle Fullscreen"
-msgstr "Tam Ekranda Göstər"
-
-#: src/totem.c:88
-msgid "Quit"
-msgstr "Çıx"
-
-#: src/totem.c:89
-msgid "Enqueue"
-msgstr "Növbəyə al"
-
-#: src/totem.c:90
-msgid "Replace"
-msgstr "Əvəz Et"
-
-#: src/totem.c:312
-msgid "Playing"
-msgstr "Çalınır"
-
-#: src/totem.c:317
-msgid "Paused"
-msgstr "Fasilədə"
-
-#: src/totem.c:357
-msgid "Totem could not eject the optical media."
-msgstr "Totem optik medianı çıxarda bilmədi."
-
-#: src/totem.c:357
-msgid "No reason given."
-msgstr "Səbəb bildirilmədi."
-
-#: src/totem.c:426
-msgid "DVD"
-msgstr "DVD"
-
-#: src/totem.c:427
-msgid "Video CD"
-msgstr "Video CD"
-
-#: src/totem.c:428
-msgid "Audio CD"
-msgstr "Audio CD"
-
-#: src/totem.c:439
-#, c-format
-msgid ""
-"Totem cannot play this type of media (%s) because you do not have the "
-"appropriate plugins to handle it."
-msgstr ""
-"Totem (%s) mediasını oxuya bilmədi çünki bunun üçün lazım olan əlavələr "
-"qurulu deyil."
-
-#: src/totem.c:440
-msgid ""
-"Please install the necessary plugins and restart Totem to be able to play "
-"this media."
-msgstr ""
-"Xahiş edirik lazım olan əlavələri qurub Totem-i yenidən başladaraq bu "
-"mediyanı oxudun."
-
-#: src/totem.c:448
-#, c-format
-msgid ""
-"Totem could not play this media (%s) although a plugin is present to handle "
-"it."
-msgstr "Lazım olan əlavələr mövcuddur ancaq Totem (%s) mediyasını oxuya bilmədi."
-
-#: src/totem.c:449
-msgid ""
-"You might want to check that a disc is present in the drive and that it is "
-"correctly configured."
-msgstr "Xahiş edirik diskin yerində olduğunu və düzgün quraşdırıldığını yoxlayın."
-
-#. Title
-#: src/totem.c:684
-#, c-format
-msgid "%s - Totem Movie Player"
-msgstr "%s - Totem Video Çalğıcısı"
-
-#: src/totem.c:698 src/totem.c:3461
-msgid "No file"
-msgstr "Fayl yoxdur"
-
-#: src/totem.c:735 src/totem.c:1956
-msgid "Totem"
-msgstr "Totem"
-
-#: src/totem.c:1242
-msgid "An error occured"
-msgstr "Bir xəta yarandı"
-
-#: src/totem.c:1651 src/totem.c:1659
-msgid "Couldn't load the 'Open Location...' interface."
-msgstr "'Mövqe Aç...' ara üzü yüklənə bilmir."
-
-#: src/totem.c:1651 src/totem.c:1659 src/totem.c:3696 src/totem.c:3721
-#: src/totem.c:3746
-msgid "Make sure that Totem is properly installed."
-msgstr "Totem'in düzgün quraşdırıldığını yoxlayın."
-
-#: src/totem.c:1909
-msgid "Totem could not display the help contents."
-msgstr "Totem yardım məzmununu göstərə bilmədi."
-
-#: src/totem.c:1927 src/vanity.c:235
-msgid "translator_credits"
-msgstr ""
-"Vasif İsmailoğlu <linuxaz@azerimail.net>\n"
-"Mətin Əmirov <metin@karegen.com>\n"
-"\n"
-"Tərcümə işləri üzrə yazışma siyahısı ünvanımız:\n"
-"<translation-team-az@lists.sourceforge.net> "
-
-#: src/totem.c:1953
-#, c-format
-msgid "Movie Player using %s"
-msgstr "%s işlədən film çalğıcısı"
-
-#: src/totem.c:1993 src/totem.c:2001 src/vanity.c:300 src/vanity.c:308
-msgid "Totem could not get a screenshot of that film."
-msgstr "Totem bu filmin ekran görüntüsünü ala bilmədi."
-
-#: src/totem.c:2001
-msgid "Please file a bug, this isn't supposed to happen."
-msgstr "Xahiş edirik xəta raportu göndərin, bu olmamalıydı."
-
-#: src/totem.c:2028
-msgid "Totem couldn't show the movie properties window."
-msgstr "Totem film xassələri pəncərəsini göstərə bilmədi."
-
-#: src/totem.c:2028
-msgid "Make sure that Totem is correctly installed."
-msgstr "Xahiş edirik Totem-in düzgün qurulduğunu yoxlayın."
-
-#: src/totem.c:2114
-#, c-format
-msgid "Totem could not seek in '%s'."
-msgstr "Totem '%s' mövqeyinə gedə bilmədi."
-
-#: src/totem.c:2894 src/totem.c:2916
-msgid "None"
+#: src/plugins/properties/totem-movie-properties.c:153 src/plugins/properties/totem-movie-properties.c:164
+msgctxt "Stream bit rate"
+msgid "N/A"
 msgstr "Yoxdur"
 
-#: src/totem.c:3366
-msgid "Totem could not startup."
-msgstr "Totem başlaya bilmədi."
-
-#: src/totem.c:3566
+#: src/plugins/properties/totem-movie-properties.c:167
 #, c-format
-msgid "Option '%s' is unknown and was ignored\n"
-msgstr "'%s' naməlumdur və nəzərə alınmamışdır\n"
+msgid "%d Hz"
+msgstr "%d Hs"
 
-#: src/totem.c:3661
-msgid "Verify your system installation. Totem will now exit."
-msgstr "Sistem qurğularınızı yoxlayın. Totem indi bağlanacaqdır."
+#: src/plugins/properties/totem-movie-properties.c:167
+msgctxt "Sample rate"
+msgid "N/A"
+msgstr "Yoxdur"
 
-#: src/totem.c:3684
-msgid "Totem couln't initialise the configuration engine."
-msgstr "Totem quraşdırma mühərrikini hazırlaya bilmədi."
+#: src/plugins/properties/totem-movie-properties.c:278
+msgid "Properties"
+msgstr "Xüsusiyyətlər"
 
-#: src/totem.c:3684
-msgid "Make sure that GNOME is properly installed."
-msgstr "GNOME-un düzgün qurulduğunu yoxlayın."
+#: src/plugins/properties/totem-movie-properties.c:303
+msgid "_Properties"
+msgstr "_Xüsusiyyətlər"
 
-#: src/totem.c:3696 src/totem.c:3721
-msgid "Couldn't load the main interface (totem.glade)."
-msgstr "Əsas ara üz (totem.glade) yüklənə bilmədi."
+#: src/plugins/properties/properties.ui:47
+msgid "Title:"
+msgstr "Başlıq:"
 
-#: src/totem.c:3746
-msgid "Couldn't load the interface for the playlist."
-msgstr "Çalğı siyahıları üçün ara üz yüklənə bilmədi."
+#: src/plugins/properties/properties.ui:67
+msgid "Artist:"
+msgstr "İfaçı:"
 
-#: src/vanity.c:63
-msgid "Debug mode on"
-msgstr "Xəta arırma modu fəal"
+#: src/plugins/properties/properties.ui:87
+msgid "Duration:"
+msgstr "Müddət:"
 
-#: src/vanity.c:259
+#: src/plugins/properties/properties.ui:107
+msgid "Year:"
+msgstr "İl:"
+
+#: src/plugins/properties/properties.ui:127
+msgid "Album:"
+msgstr "Albom:"
+
+#: src/plugins/properties/properties.ui:235
+msgid "Comment:"
+msgstr "Rəy:"
+
+#: src/plugins/properties/properties.ui:273
+msgid "Container:"
+msgstr "Konteyner:"
+
+#: src/plugins/properties/properties.ui:345
+msgid "Dimensions:"
+msgstr "Ölçülər:"
+
+#: src/plugins/properties/properties.ui:365 src/plugins/properties/properties.ui:609
+msgid "Codec:"
+msgstr "Kodek:"
+
+#: src/plugins/properties/properties.ui:385
+msgid "Framerate:"
+msgstr "Kadr sürəti:"
+
+#: src/plugins/properties/properties.ui:405 src/plugins/properties/properties.ui:572
+msgid "Bitrate:"
+msgstr "Bit sürəti:"
+
+#: src/plugins/properties/properties.ui:536
+msgid "Sample rate:"
+msgstr "Diskretləşdirmə tezliyi:"
+
+#: src/plugins/properties/properties.ui:646
+msgid "Channels:"
+msgstr "Kanallar:"
+
+#. Title
+#: src/plugins/properties/bacon-video-widget-properties.c:98
+msgctxt "Title"
+msgid "Unknown"
+msgstr "Naməlum"
+
+#. Artist
+#: src/plugins/properties/bacon-video-widget-properties.c:100
+msgctxt "Artist"
+msgid "Unknown"
+msgstr "Naməlum"
+
+#. Album
+#: src/plugins/properties/bacon-video-widget-properties.c:102
+msgctxt "Album"
+msgid "Unknown"
+msgstr "Naməlum"
+
+#. Year
+#: src/plugins/properties/bacon-video-widget-properties.c:104
+msgctxt "Year"
+msgid "Unknown"
+msgstr "Naməlum"
+
+#. Container
+#: src/plugins/properties/bacon-video-widget-properties.c:110
+msgctxt "Media container"
+msgid "Unknown"
+msgstr "Naməlum"
+
+#. Dimensions
+#: src/plugins/properties/bacon-video-widget-properties.c:113
+msgctxt "Dimensions"
+msgid "N/A"
+msgstr "Yoxdur"
+
+#. Video Codec
+#: src/plugins/properties/bacon-video-widget-properties.c:115
+msgctxt "Video codec"
+msgid "N/A"
+msgstr "Yoxdur"
+
+#: src/plugins/properties/bacon-video-widget-properties.c:118
+msgctxt "Video bit rate"
+msgid "N/A"
+msgstr "Yoxdur"
+
+#: src/plugins/properties/bacon-video-widget-properties.c:121 src/plugins/properties/bacon-video-widget-properties.c:253
+msgctxt "Frame rate"
+msgid "N/A"
+msgstr "Yoxdur"
+
+#: src/plugins/properties/bacon-video-widget-properties.c:125
+msgctxt "Audio bit rate"
+msgid "N/A"
+msgstr "Yoxdur"
+
+#. Audio Codec
+#: src/plugins/properties/bacon-video-widget-properties.c:127
+msgctxt "Audio codec"
+msgid "N/A"
+msgstr "Yoxdur"
+
+#. Sample rate
+#: src/plugins/properties/bacon-video-widget-properties.c:129
+msgid "0 Hz"
+msgstr "0 Hs"
+
+#. Channels
+#: src/plugins/properties/bacon-video-widget-properties.c:131
+msgid "0 Channels"
+msgstr "0 kanal"
+
+#: src/plugins/properties/bacon-video-widget-properties.c:147
 #, c-format
-msgid "Webcam utility using %s"
-msgstr "%s işlədən Webcam təminatı"
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d saat"
+msgstr[1] "%d saat"
 
-#: src/vanity.c:308
-msgid "Please file a bug, this isn't supposed to happen"
-msgstr "Xahiş edirik xəta raportu göndərin, bu olmamalıydı"
-
-#: src/vanity.c:551
+#: src/plugins/properties/bacon-video-widget-properties.c:149
 #, c-format
-msgid ""
-"Vanity could not startup:\n"
-"%s"
-msgstr ""
-"Vanity başladıla bilmədi:\n"
-"%s"
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d dəqiqə"
+msgstr[1] "%d dəqiqə"
 
-#: src/vanity.c:552
-msgid "No reason"
-msgstr "Səbəbsiz"
-
-#: src/vanity.c:590
+#: src/plugins/properties/bacon-video-widget-properties.c:152
 #, c-format
-msgid ""
-"Vanity could not contact the webcam.\n"
-"Reason: %s"
-msgstr ""
-"Vanity veb kamerası ilə əlaqə qura bilmədi.\n"
-"Səbəb: %s"
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d saniyə"
+msgstr[1] "%d saniyə"
 
-#: src/vanity.c:606
+#  hour:minutes:seconds
+#. 5 hours 2 minutes 12 seconds
+#: src/plugins/properties/bacon-video-widget-properties.c:160
 #, c-format
-msgid ""
-"Vanity could not play video from the webcam.\n"
-"Reason: %s"
-msgstr ""
-"Vanity veb cameradan gələn videonu oxuda bilmədi.\n"
-"Səbəb: %s"
+msgctxt "hours minutes seconds"
+msgid "%s %s %s"
+msgstr "%s %s %s"
 
-#: src/vanity.c:642
-msgid "Vanity Webcam Utility"
-msgstr "Vanity Webcam Vasitəsi"
-
-#: src/vanity.c:647
-msgid ""
-"Could not initialise the thread-safe libraries.\n"
-"Verify your system installation. Vanity will now exit."
-msgstr ""
-"Thread-safe kitabxanaları başladıla bilmədi.\n"
-"Sistem qurğularını yoxlayın. Vanity indi bağlanacaq."
-
-#: src/vanity.c:672
+#  minutes:seconds
+#. 5 hours 2 minutes
+#: src/plugins/properties/bacon-video-widget-properties.c:163
 #, c-format
-msgid ""
-"Vanity couln't initialise the \n"
-"configuration engine:\n"
-"%s"
-msgstr ""
-"Vanity quraşdırma motorunu \n"
-"başlada bilmədi:\n"
-"%s"
+msgctxt "hours minutes"
+msgid "%s %s"
+msgstr "%s %s"
 
-#: src/vanity.c:689 src/vanity.c:704
-msgid ""
-"Couldn't load the main interface (vanity.glade).\n"
-"Make sure that Vanity is properly installed."
-msgstr ""
-"Əsas ara üz (vanity.glade) yüklənə bilmədi.\n"
-"Vanity-nin düzgün qurulduğunu yoxlayın."
+#. 5 hours
+#: src/plugins/properties/bacon-video-widget-properties.c:166
+#, c-format
+msgctxt "hours"
+msgid "%s"
+msgstr "%s"
 
+#  minutes:seconds
+#. 2 minutes 12 seconds
+#: src/plugins/properties/bacon-video-widget-properties.c:172
+#, c-format
+msgctxt "minutes seconds"
+msgid "%s %s"
+msgstr "%s %s"
+
+#. 2 minutes
+#: src/plugins/properties/bacon-video-widget-properties.c:175
+#, c-format
+msgctxt "minutes"
+msgid "%s"
+msgstr "%s"
+
+#. 0 seconds
+#: src/plugins/properties/bacon-video-widget-properties.c:182
+msgid "0 seconds"
+msgstr "0 saniyə"
+
+#: src/plugins/properties/bacon-video-widget-properties.c:246
+#, c-format
+msgid "%0.3f frame per second"
+msgid_plural "%0.3f frames per second"
+msgstr[0] "saniyədə %0.3f kadr"
+msgstr[1] "saniyədə %0.3f kadr"
+
+#: src/plugins/properties/bacon-video-widget-properties.c:249
+#, c-format
+msgid "%0.2f frame per second"
+msgid_plural "%0.2f frames per second"
+msgstr[0] "saniyədə %0.2f kadr"
+msgstr[1] "saniyədə %0.2f kadr"
+
+#: src/plugins/pythonconsole/org.gnome.totem.plugins.pythonconsole.gschema.xml.in:6
+msgid "rpdb2 password"
+msgstr "rpdb2 şifrəsi"
+
+#: src/plugins/pythonconsole/org.gnome.totem.plugins.pythonconsole.gschema.xml.in:7
+msgid "A password to protect the rpdb2 server for debugging Totem from unauthorized remote access. If this is empty, a default of “totem” will be used."
+msgstr "Totem-i sazlayarkən rpdb2 serverini icazəsiz uzaq girişdən qoruyan şifrə. Boşdursa, standart olaraq “totem” istifadə olunur."
+
+#: src/plugins/pythonconsole/pythonconsole.plugin.desktop.in:5
+msgid "Python Console"
+msgstr "Python konsolu"
+
+#: src/plugins/pythonconsole/pythonconsole.plugin.desktop.in:6
+msgid "Interactive Python console"
+msgstr "İnteraktiv Python konsolu"
+
+#. pylint: disable=no-member
+#. pylint: disable=no-member
+#: src/plugins/pythonconsole/pythonconsole.py:80
+msgid "_Python Console"
+msgstr "_Python konsolu"
+
+#. pylint: disable=no-member
+#: src/plugins/pythonconsole/pythonconsole.py:86
+msgid "Python Debugger"
+msgstr "Python sazlayıcısı"
+
+#. pylint: disable=E1101
+#: src/plugins/pythonconsole/pythonconsole.py:97
+#, python-format
+msgid "You can access the Totem.Object through “totem_object” :\\n%s"
+msgstr "Totem.Object-ə “totem_object” ilə giriş mümkündür :\\n%s"
+
+#: src/plugins/pythonconsole/pythonconsole.py:101
+msgid "Videos Python Console"
+msgstr "Videolar Python konsolu"
+
+#. pylint: disable=W0613
+#: src/plugins/pythonconsole/pythonconsole.py:111
+msgid "After you press OK, Videos will wait until you connect to it with winpdb or rpdb2. If you have not set a debugger password in DConf, it will use the default password (“totem”)."
+msgstr "OK basandan sonra Videolar siz ona winpdb və ya rpdb2 ilə qoşulana qədər gözləyəcək. DConf-da sazlayıcı şifrəsi təyin etməmisinizsə, standart şifrə (“totem”) istifadə olunacaq."
+
+#: src/plugins/recent/recent.plugin.desktop.in:5
+msgid "Recent files"
+msgstr "Son istifadə olunan fayllar"
+
+#: src/plugins/recent/recent.plugin.desktop.in:6
+msgid "Adds files that have been played to recent files"
+msgstr "Oxudulmuş faylları son istifadə olunan fayllara əlavə edir"
+
+#: src/plugins/rotation/rotation.plugin.desktop.in:5
+msgid "Rotation Plugin"
+msgstr "Döndərmə plagini"
+
+#: src/plugins/rotation/rotation.plugin.desktop.in:6
+msgid "Allows videos to be rotated if they are in the wrong orientation"
+msgstr "İstiqaməti yanlış olan videoları döndərməyə imkan verir"
+
+#: src/plugins/rotation/totem-rotation.c:259
+msgid "_Rotate ↷"
+msgstr "_Döndər ↷"
+
+#: src/plugins/rotation/totem-rotation.c:263
+msgid "Rotate ↶"
+msgstr "Döndər ↶"
+
+#: src/plugins/save-file/save-file.plugin.desktop.in:5
+msgid "Save Copy"
+msgstr "Surətini saxla"
+
+#: src/plugins/save-file/save-file.plugin.desktop.in:6
+msgid "Save a copy of the currently playing movie"
+msgstr "Hazırda oxudulan filmin surətini saxla"
+
+#: src/plugins/save-file/totem-save-file.c:89
+msgid "The video could not be made available offline."
+msgstr "Videonu oflayn əlçatan etmək mümkün olmadı."
+
+#. translators: “Files” refers to nautilus' name
+#: src/plugins/save-file/totem-save-file.c:91
+msgid "“Files” is not available."
+msgstr "“Fayllar” əlçatan deyil."
+
+#. translators: Movie is the default saved movie filename,
+#. * without the suffix
+#: src/plugins/save-file/totem-save-file.c:159
+msgid "Movie"
+msgstr "Film"
+
+#: src/plugins/save-file/totem-save-file.c:442
+msgid "Make Available Offline"
+msgstr "Oflayn əlçatan et"
+
+#: src/plugins/screensaver/screensaver.plugin.desktop.in:5
+msgid "Screen Saver"
+msgstr "Ekran qoruyucusu"
+
+#: src/plugins/screensaver/screensaver.plugin.desktop.in:6
+msgid "Deactivates the screen saver when a movie is playing"
+msgstr "Film oxudulanda ekran qoruyucusunu deaktivləşdirir"
+
+#: src/plugins/screensaver/totem-screensaver.c:77
+msgid "Playing a movie"
+msgstr "Film oxudulur"
+
+#: src/plugins/screenshot/gallery.ui:41
+msgid "Screenshot width (in pixels):"
+msgstr "Ekran görüntüsünün eni (piksellə):"
+
+#: src/plugins/screenshot/gallery.ui:50
+msgid "Calculate the number of screenshots"
+msgstr "Ekran görüntülərinin sayını hesabla"
+
+#: src/plugins/screenshot/gallery.ui:73
+msgid "Number of screenshots:"
+msgstr "Ekran görüntülərinin sayı:"
+
+#. Translators: "Screenshots" is the name of the folder under ~/Pictures for screenshots,
+#. * same as used in GNOME Shell:
+#. * https://gitlab.gnome.org/GNOME/gnome-shell/-/blob/gnome-42/js/ui/screenshot.js#L2072
+#: src/plugins/screenshot/screenshot-filename-builder.c:101
+msgid "Screenshots"
+msgstr "Ekran görüntüləri"
+
+#. translators: this is the name of the file that gets made up
+#. * with the screenshot if the entire screen is taken
+#: src/plugins/screenshot/screenshot-filename-builder.c:154
+#, c-format
+msgid "Screenshot from %s.png"
+msgstr "%s ekran görüntüsü.png"
+
+#. translators: this is the name of the file that gets
+#. * made up with the screenshot if the entire screen is
+#. * taken
+#: src/plugins/screenshot/screenshot-filename-builder.c:161
+#, c-format
+msgid "Screenshot from %s - %d.png"
+msgstr "%s ekran görüntüsü - %d.png"
+
+#: src/plugins/screenshot/screenshot.plugin.desktop.in:5
+msgid "Screenshot"
+msgstr "Ekran görüntüsü"
+
+#: src/plugins/screenshot/screenshot.plugin.desktop.in:6
+msgid "Allows screenshots and galleries to be taken of videos"
+msgstr "Videoların ekran görüntülərini və qalereyalarını yaratmağa imkan verir"
+
+#: src/plugins/screenshot/totem-gallery.c:86
+msgid "Save Gallery"
+msgstr "Qalereyanı saxla"
+
+#: src/plugins/screenshot/totem-gallery.c:93
+msgid "_Save"
+msgstr "_Saxla"
+
+#. Translators: The first argument is the movie title. The second
+#. * argument is a number which is used to prevent overwriting files.
+#. * Just translate "Gallery", and not the ".jpg". Example:
+#. * "Galerie-%s-%d.jpg".
+#: src/plugins/screenshot/totem-gallery.c:110
+#, c-format
+msgid "Gallery-%s-%d.jpg"
+msgstr "Qalereya-%s-%d.jpg"
+
+#. Set up the window
+#: src/plugins/screenshot/totem-gallery-progress.c:99
+msgid "Creating Gallery…"
+msgstr "Qalereya yaradılır…"
+
+#. Set the progress label
+#: src/plugins/screenshot/totem-gallery-progress.c:105
+#, c-format
+msgid "Saving gallery as “%s”"
+msgstr "Qalereya “%s” kimi saxlanılır"
+
+#: src/plugins/screenshot/totem-screenshot-plugin.c:177 src/plugins/screenshot/totem-screenshot-plugin.c:184
+msgid "Videos could not get a screenshot of the video."
+msgstr "Videolar videonun ekran görüntüsünü ala bilmədi."
+
+#: src/plugins/screenshot/totem-screenshot-plugin.c:184
+msgid "This is not supposed to happen; please file a bug report."
+msgstr "Bu baş verməməli idi; xəta hesabatı göndərin."
+
+#: src/plugins/screenshot/totem-screenshot-plugin.c:274
+msgid "Take _Screenshot"
+msgstr "Ekran _görüntüsü çək"
+
+#: src/plugins/screenshot/totem-screenshot-plugin.c:280
+msgid "Create Screenshot _Gallery…"
+msgstr "Ekran görüntüsü _qalereyası yarat…"
+
+#: src/plugins/skipto/skipto.plugin.desktop.in:5 src/plugins/skipto/totem-skipto.c:206
+msgid "Skip To"
+msgstr "Buraya keç"
+
+#: src/plugins/skipto/skipto.plugin.desktop.in:6
+msgid "Provides the “Skip to” dialog"
+msgstr "“Buraya keç” pəncərəsini təqdim edir"
+
+#: src/plugins/skipto/skipto.ui:22
+msgid "_Skip to:"
+msgstr "_Buraya keç:"
+
+#. Update the "seconds" label so that it always has the correct singular/plural form
+#. Translators: label for the seconds selector in the "Skip to" dialogue
+#: src/plugins/skipto/totem-skipto.c:170
+msgid "second"
+msgid_plural "seconds"
+msgstr[0] "saniyə"
+msgstr[1] "saniyə"
+
+#. Fix the label width at the maximum necessary for the plural labels, to prevent it changing size when we change the spinner value
+#. Translators: you should translate this string to a number (written in digits) which corresponds to the longer character length of the
+#. * translations for "second" and "seconds", as translated elsewhere in this file. For example, in English, "second" is 6 characters long and
+#. * "seconds" is 7 characters long, so this string should be translated to "7". See: bgo#639398
+#: src/plugins/skipto/totem-skipto.c:200
+msgctxt "Skip To label length"
+msgid "7"
+msgstr "7"
+
+#: src/plugins/skipto/totem-skipto.c:209
+msgid "_Skip To"
+msgstr "_Buraya keç"
+
+#: src/plugins/skipto/totem-skipto-plugin.c:198
+msgid "_Skip To…"
+msgstr "_Buraya keç…"
+
+#: src/plugins/variable-rate/totem-variable-rate-plugin.c:65
+msgctxt "playback rate"
+msgid "× 0.75"
+msgstr "× 0.75"
+
+#: src/plugins/variable-rate/totem-variable-rate-plugin.c:66
+msgctxt "playback rate"
+msgid "Normal"
+msgstr "Normal"
+
+#: src/plugins/variable-rate/totem-variable-rate-plugin.c:67
+msgctxt "playback rate"
+msgid "× 1.1"
+msgstr "× 1.1"
+
+#: src/plugins/variable-rate/totem-variable-rate-plugin.c:68
+msgctxt "playback rate"
+msgid "× 1.25"
+msgstr "× 1.25"
+
+#: src/plugins/variable-rate/totem-variable-rate-plugin.c:69
+msgctxt "playback rate"
+msgid "× 1.5"
+msgstr "× 1.5"
+
+#: src/plugins/variable-rate/totem-variable-rate-plugin.c:70
+msgctxt "playback rate"
+msgid "× 1.75"
+msgstr "× 1.75"
+
+#: src/plugins/variable-rate/totem-variable-rate-plugin.c:78
+#, c-format
+msgid "Speed: %s"
+msgstr "Sürət: %s"
+
+#: src/plugins/variable-rate/variable-rate.plugin.desktop.in:5
+msgid "Variable Rate"
+msgstr "Dəyişən sürət"
+
+#: src/plugins/variable-rate/variable-rate.plugin.desktop.in:6
+msgid "Provides the variable rate menu item"
+msgstr "Dəyişən sürət menyu elementini təqdim edir"
