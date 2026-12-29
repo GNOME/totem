@@ -6,12 +6,12 @@
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2004, 2005, 2006, 2007, 2008, 2009, 2010.
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2011, 2013, 2014, 2015, 2016, 2017.
 # Julen Ruiz Aizpuru <julenx@gmail.com>, 2011.
-# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2019, 2020, 2022, 2023, 2025.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2019, 2020, 2022, 2023, 2025, 2026.
 msgid ""
 msgstr "Project-Id-Version: totem master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/totem/issues\n"
-"POT-Creation-Date: 2025-09-04 14:24+0000\n"
-"PO-Revision-Date: 2025-09-04 10:00+0100\n"
+"POT-Creation-Date: 2026-05-02 08:24+0000\n"
+"PO-Revision-Date: 2026-12-29 10:00+0100\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -22,9 +22,9 @@ msgstr "Project-Id-Version: totem master\n"
 "X-Project-Style: gnome\n"
 
 #: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:6 data/totem.ui:472
-#: src/totem.c:34 src/totem-grilo.c:1897
-msgid "Videos"
-msgstr "Bideoak"
+#: src/totem.c:34
+msgid "Totem"
+msgstr "Totem"
 
 #: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:7
 #: data/org.gnome.Totem.desktop.in.in:3
@@ -33,18 +33,24 @@ msgstr "Filmen erreprodukzioa"
 
 #: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:11
 msgid ""
-"Videos is the official movie player of the GNOME desktop environment. It "
+"Totem is the historical movie player for the GNOME desktop environment. It "
 "features a searchable list of local videos, and DVDs, as well as local "
-"network video shares (using UPnP/DLNA) and video highlights from a number of "
-"web sites."
-msgstr "Videos (Bideoak) GNOME mahaigaineko ingurunearen film-erreproduzigailu ofiziala da. Bideo lokalen eta DVDen zerrenda bilagarria sortzen du, bai eta sareko bideo partekatuena (UPnP/DLNA erabilita) eta hainbat webgunetako bideo nabarmenena ere."
+"network video shares (using UPnP/DLNA)."
+msgstr "Totem GNOME mahaigaineko ingurunearen film-erreproduzigailu historikoa da. Bideo lokalen eta DVDen zerrenda bilagarria sortzen du, bai eta sareko bideo partekatuena (UPnP/DLNA erabilita)."
 
-#: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:17
+#: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:16
 msgid ""
-"Videos comes with added functionality such as a subtitle downloader, the "
-"ability to speed up or down playback, create screenshot galleries, and "
-"support for recording DVDs."
-msgstr "Videos aplikazioak funtzionaltasun gehigarriak ditu, adibidez azpitituluen deskarga, erreprodukzioa azkartu edo moteltzeko aukera, pantaila-kapturen galerien sorrera eta DVDak grabatzeko euskarria."
+"Totem comes with added functionality such as a subtitle downloader, the "
+"ability to speed up or down playback, and creating screenshot galleries."
+msgstr "Totem aplikazioak funtzionaltasun gehigarriak ditu, adibidez azpitituluen deskarga, erreprodukzioa azkartu edo moteltzeko aukera eta pantaila-kapturen galerien sorrera."
+
+#: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:36
+msgid "Playing a video"
+msgstr "Bideo bat erreproduzitzen"
+
+#: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:40
+msgid "Browsing videos"
+msgstr "Bideoak arakatzen"
 
 #: data/metainfo/org.gnome.Totem.metainfo.xml.in.in:44
 msgid "The GNOME Project"
@@ -890,8 +896,8 @@ msgid "Select None"
 msgstr "Ez hautatu ezer"
 
 #: src/totem.c:32
-msgid "Videos Preview"
-msgstr "Bideoen aurrebista"
+msgid "Totem Preview"
+msgstr "Totem aurrebista"
 
 #. Translators: The first string is "Filename" (as translated); the second is an actual filename.
 #. The third string is "Resolution" (as translated); the fourth and fifth are screenshot height and width, respectively.
@@ -941,6 +947,10 @@ msgstr "Bilaketa-errorea"
 #: src/totem-grilo.c:1303
 msgid "Local"
 msgstr "Lokala"
+
+#: src/totem-grilo.c:1897
+msgid "Videos"
+msgstr "Bideoak"
 
 #: src/totem-grilo.c:1906 src/plugins/properties/properties.ui:722
 msgid "Channels"
@@ -1012,20 +1022,20 @@ msgstr "Erreproduzitu"
 
 #: src/totem-object.c:1480 src/totem-object.c:1506 src/totem-object.c:2093
 #, c-format
-msgid "Videos could not play “%s”."
-msgstr "Bideoak aplikazioak ezin du “%s” erreproduzitu."
+msgid "Totem could not play “%s”."
+msgstr "Totem aplikazioak ezin du “%s” erreproduzitu."
 
 #: src/totem-object.c:2262
-msgid "Videos could not display the help contents."
-msgstr "Bideoak aplikazioak ezin ditu laguntza-edukiak bistaratu."
+msgid "Totem could not display the help contents."
+msgstr "Totem aplikazioak ezin ditu laguntza-edukiak bistaratu."
 
 #: src/totem-object.c:2509
 msgid "An error occurred"
 msgstr "Errorea gertatu da"
 
 #: src/totem-object.c:3937
-msgid "Videos could not startup."
-msgstr "Bideoak aplikazioa ezin da abiarazi."
+msgid "Totem could not startup."
+msgstr "Totem ezin da abiarazi."
 
 #: src/totem-object.c:3938 src/plugins/screenshot/totem-screenshot-plugin.c:163
 msgid "No reason."
@@ -1403,7 +1413,7 @@ msgstr "Azpitituluen hizkuntza"
 
 #: src/plugins/opensubtitles/org.gnome.totem.plugins.opensubtitles.gschema.xml.in:7
 msgid "The language to search for subtitles for movies in."
-msgstr "Hizkuntza filmeen azpitituluetan bilatzeko."
+msgstr "Hizkuntza filmen azpitituluetan bilatzeko."
 
 #: src/plugins/properties/movie-properties.plugin.desktop.in:5
 msgid "Movie Properties"
@@ -1649,16 +1659,16 @@ msgid "You can access the Totem.Object through “totem_object” :\\n%s"
 msgstr "Totem.Object atzi dezakezu “totem_object” erabiliz:\\n%s"
 
 #: src/plugins/pythonconsole/pythonconsole.py:81
-msgid "Videos Python Console"
-msgstr "Bideoak aplikazioaren Python kontsola"
+msgid "Totem Python Console"
+msgstr "Totemen Python kontsola"
 
 #. pylint: disable=W0613
 #: src/plugins/pythonconsole/pythonconsole.py:91
 msgid ""
-"After you press OK, Videos will wait until you connect to it with winpdb or "
+"After you press OK, Totem will wait until you connect to it with winpdb or "
 "rpdb2. If you have not set a debugger password in DConf, it will use the "
 "default password (“totem”)."
-msgstr "'Ados' sakatu ondoren, Bideoak aplikazioa zain geratuko da winpdb edo rpdb2-rekin konektatu arte. Ez bada araztailearen pasahitzik zehaztu DConf-en, pasahitz lehenetsia erabiliko da (“totem“)."
+msgstr "'Ados' sakatu ondoren, Totem aplikazioa zain geratuko da winpdb edo rpdb2-rekin konektatu arte. Ez bada araztailearen pasahitzik zehaztu DConf-en, pasahitz lehenetsia erabiliko da (“totem“)."
 
 #: src/plugins/recent/recent.plugin.desktop.in:5
 msgid "Recent files"
@@ -1692,22 +1702,22 @@ msgstr "Gorde kopia bat"
 msgid "Save a copy of the currently playing movie"
 msgstr "Gorde unean erreproduzitzen ari den filmaren kopia"
 
-#: src/plugins/save-file/totem-save-file.c:75
+#: src/plugins/save-file/totem-save-file.c:77
 msgid "The video could not be made available offline."
 msgstr "Bideoa ezin izan da lineaz kanpo erabilgarri jarri."
 
 #. translators: “Files” refers to nautilus' name
-#: src/plugins/save-file/totem-save-file.c:77
+#: src/plugins/save-file/totem-save-file.c:79
 msgid "“Files” is not available."
 msgstr "Files ez dago erabilgarri."
 
 #. translators: Movie is the default saved movie filename,
 #. * without the suffix
-#: src/plugins/save-file/totem-save-file.c:158
+#: src/plugins/save-file/totem-save-file.c:137
 msgid "Movie"
 msgstr "Filma"
 
-#: src/plugins/save-file/totem-save-file.c:441
+#: src/plugins/save-file/totem-save-file.c:313
 msgid "Make Available Offline"
 msgstr "Egin erabilgarri lineaz kanpo"
 
@@ -1772,8 +1782,8 @@ msgstr "_Gorde"
 
 #: src/plugins/screenshot/totem-screenshot-plugin.c:163
 #: src/plugins/screenshot/totem-screenshot-plugin.c:170
-msgid "Videos could not get a screenshot of the video."
-msgstr "Bideoak aplikaizoak ezin izan du bideo horren pantaila-argazkia egin."
+msgid "Totem could not get a screenshot of the video."
+msgstr "Totem aplikazioak ezin izan du bideo horren pantaila-argazkia egin."
 
 #: src/plugins/screenshot/totem-screenshot-plugin.c:170
 msgid "This is not supposed to happen; please file a bug report."
@@ -1834,6 +1844,9 @@ msgstr "Emari aldakorra"
 #: src/plugins/variable-rate/variable-rate.plugin.desktop.in:6
 msgid "Provides the variable rate menu item"
 msgstr "Menuaren elementu bat eskaintzen du emari aldakorrarentzako"
+
+#~ msgid "Videos Python Console"
+#~ msgstr "Bideoak aplikazioaren Python kontsola"
 
 #~ msgid "Unable to play the file"
 #~ msgstr "Ezin da fitxategia erreproduzitu"
@@ -1955,9 +1968,6 @@ msgstr "Menuaren elementu bat eskaintzen du emari aldakorrarentzako"
 
 #~ msgid "Make sure that Totem is properly installed."
 #~ msgstr "Ziurtatu Totem behar bezala instalatuta dagoela."
-
-#~ msgid "Totem Python Console"
-#~ msgstr "Totemen Python kontsola"
 
 #~ msgid "The MediaPlayer2 object does not implement the ‘%s’ interface"
 #~ msgstr "MediaPlayer2 objektuak ez du '%s' interfazea inplementatzen"
